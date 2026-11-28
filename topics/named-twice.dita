@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="named-twice" xml:lang="en-GB">
+  <title>Checking for one thing named twice</title>
+  <shortdesc>After the names are drafted, a check lists pairs of proposed categories that may be the same thing in two wordings, for a person to decide.</shortdesc>
+  <conbody>
+    <p>Each group is named by looking at that group and its nearest neighbours. Nothing in that
+      step compares all the finished names with one another. So two groups can be given names
+      that mean the same thing, such as “Adults aged 18 and over” and “Anyone aged 18 or
+      over”.</p>
+    <p>A person offered both as choices has to guess that they should pick both.</p>
+    <p>A check now runs after naming. It lists two proposed categories as a possible pair
+      when:</p>
+    <ul>
+      <li>their names share most of their words, or</li>
+      <li>the phrases that define them sit very close together on the map of meaning.</li>
+    </ul>
+    <p>On the pilot it listed 28 pairs across three lists of proposed categories. Many are not
+      duplicates but a wider and a narrower group, such as “Carers” and “Parents and
+      carers”.</p>
+    <p>The check only proposes. A person decides whether each pair is merged or kept apart.</p>
+  </conbody>
+</concept>

@@ -72,6 +72,11 @@ Check every row. The "Guide says" column is the wording on 19 November 2026.
 | `search-users` | AI assistants, then professionals, then the public | Decision D4; study section 11.2 |
 | `why-trust` | Needs catalogue is the quality test; hand-checked sample | Study section 8 |
 | `repositories` | Six repositories and what each produces | Study section 12; each README |
+| `open-to-everyone` | About one listing in five says it is open to everyone; a wording rule is applied afterwards | `oruk-enrich/extract/instruction.txt` (item 3a); `oruk-semantic-search/spikes/ssr-trial/open_wording.py` |
+| `named-twice` | 28 possible pairs across three lists | `oruk-enrich/extract/conceptcheck.py` and its reports in the run folder (`concept-check/`) |
+| `search-narrowing` | Three rules for the choices offered under results | `oruk-semantic-search/docs/architecture.md` section 4; the trial in `spikes/ssr-trial` |
+| `pilot-so-far` | The pilot's figures on 28 November 2026 | The run folder: `extract-v4/run.json`, `naming-v3/`, `assign-v3-offer/`, `concept-check/` |
+| `step-restate` | The form's added places: action and subject, purpose, not for, open to everyone | `oruk-enrich/extract/instruction.txt` and `schema.json` |
 | `status` | State of each part; "one to two nights" to process everything | Each README "Status" line; chain document section 4; enrich benchmarks |
 | `in-brief` | Three aims; proof of concept, not a national service | Study section 1 |
 
@@ -100,8 +105,8 @@ In rough order of how soon it will date:
 Known gaps in the design on 19 November 2026 that the guide passes over. If they have been
 settled, say how; if not, do not imply they are:
 
-- the "what it helps with" dimension has no field in the extraction form, so it is not yet
-  clear whether purpose is stated or inferred
+- (settled 28 November 2026) "what it helps with" now has a field in the extraction form: a
+  purpose is recorded only where the listing states it, with a quotation. `step-restate` says so
 - no written rule separates purpose from circumstance
 - no rule set for how the dimensions combine (which are required, how many values each takes)
 - the extraction step's accuracy has not been measured; the hand-checked sample and the needs
@@ -207,3 +212,4 @@ Add a row at each refresh.
 | 2026-11-24 | Nicholas Oughtibridge with Claude | Draft classification only (section 8a), regenerated from `oruk-data/pilot-5` with oruk-enrich `a31eb8a`; the guide's topics were not re-checked | Classification regenerated: 115 service-type, 76 audience and 29 eligibility categories from a six-directory pilot (Lancashire added; Open Sessions sampled as a domain feed); needs links remapped; the needs-based test has not been re-run, so its page says so; local build clean (no broken links, 0 metadata findings), PDF not built here (DesignSystemPDF not installed) |
 | 2026-11-25 | Nicholas Oughtibridge with Claude | Draft classification only, regenerated from `oruk-data/pilot-5` with oruk-enrich `a31eb8a`, now with `pilot-5/needs-test-0.6B` | Needs-based test run on pilot-5 (33 needs, 5 places, 165 cases, 1,843 model-made judgements, 0 human-checked; Open Sessions left out because it is not a place) and its page and results added; against the placeholder bars 0 of 3 safety needs pass (search or browse) and 4 of 18 important needs pass search, 2 of 18 browse; local build clean (316 pages, no broken links, 0 metadata findings), PDF not built here |
 | 2026-11-26 | Nicholas Oughtibridge with Claude | Draft classification only, regenerated from `oruk-data/pilot-5` with oruk-enrich `d5a4001` plus the exporter change that adds the route-comparison page (committed after it), now also with `pilot-5/needs-test-routes-v2` | Added the page "Does classifying services help people find them?": search compared with nine routes that use the three classifications, on 165 need-and-place cases (154 with a suitable service), judged by a model, none by a person. Every service in the six directories is now indexed by service type, audience and eligibility, with second labels and an age filter. Result: no route beats search on the hit rate (search 0.94, best classification route 0.90); the routes using audience and eligibility cut the share of unusable services from 0.18 to 0.11 to 0.14. Need age bands were written by the study's author and not reviewed. Local build clean (317 pages, no broken links, 0 metadata findings), PDF not built here |
+| 2026-11-28 | Nicholas Oughtibridge with Claude | oruk-enrich `5a09618`, oruk-semantic-search `badf74d`, and the run folder `oruk-data/pilot-5` (`extract-v4`, `naming-v3`, `assign-v3-offer`, `concept-check`). Only the topics named here were checked; the rest of the fact map was not, and the sibling READMEs' status lines are out of date and were not used | Guide only; the draft classification was not regenerated. `status` rewritten: a draft classification and a trial search now exist, unreviewed. `step-restate` gains the form's added places. New topics: `open-to-everyone`, `named-twice`, `search-narrowing`, `pilot-so-far`. One known gap settled (purpose has a field). Edition and revised date set in both bookmaps |

@@ -10,9 +10,10 @@
     <author>iStandUK</author>
     <critdates>
       <created date="2026-11-19"/>
+      <revised modified="2026-11-28"/>
     </critdates>
     <bookid>
-      <edition>Draft, November 2026</edition>
+      <edition>Draft, 28 November 2026</edition>
     </bookid>
     <bookrights>
       <copyrfirst><year>2026</year></copyrfirst>
@@ -40,6 +41,7 @@
     <topicref href="topics/dimension-list.dita"/>
     <topicref href="topics/audience-separate-from-type.dita"/>
     <topicref href="topics/for-and-only-for.dita"/>
+    <topicref href="topics/open-to-everyone.dita"/>
     <topicref href="topics/purpose-links-services.dita"/>
     <topicref href="topics/browsing-menus.dita"/>
   </chapter>
@@ -54,6 +56,7 @@
     <topicref href="topics/step-restate.dita"/>
     <topicref href="topics/step-group.dita"/>
     <topicref href="topics/step-draft.dita"/>
+    <topicref href="topics/named-twice.dita"/>
     <topicref href="topics/step-decide.dita"/>
     <topicref href="topics/frozen-versions.dita"/>
     <topicref href="topics/existing-lists.dita"/>
@@ -64,11 +67,13 @@
   </chapter>
   <chapter href="topics/searching.dita">
     <topicref href="topics/search-safeguards.dita"/>
+    <topicref href="topics/search-narrowing.dita"/>
     <topicref href="topics/search-users.dita"/>
   </chapter>
   <chapter href="topics/why-trust.dita"/>
   <chapter href="topics/components.dita">
     <topicref href="topics/repositories.dita"/>
     <topicref href="topics/status.dita"/>
+    <topicref href="topics/pilot-so-far.dita"/>
   </chapter>
 </bookmap>

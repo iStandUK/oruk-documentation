@@ -8,5 +8,29 @@
       thing on offer, who it says it is for, any restrictions, and who provides it.</p>
     <p>This is the step that separates the dimensions. A listing that bundles several services
       is split into one entry for each.</p>
+    <p>The pilot showed that the form needed more places, and they have been added:</p>
+    <dl>
+      <dlentry>
+        <dt>What happens, apart from what it is about</dt>
+        <dd>“Getting advice by phone about epilepsy” is recorded as an action, getting advice by
+          phone, and a subject, epilepsy. The same action then groups with advice on other
+          subjects, and the same subject with other kinds of help.</dd>
+      </dlentry>
+      <dlentry>
+        <dt>What it helps with</dt>
+        <dd>Recorded only where the listing says so in its own words, such as “reducing
+          isolation”. It is never worked out from the type of service.</dd>
+      </dlentry>
+      <dlentry>
+        <dt>Who it is not for</dt>
+        <dd>Such as “we cannot support people in crisis”.</dd>
+      </dlentry>
+      <dlentry>
+        <dt>Open to everyone</dt>
+        <dd>Words that say nobody is kept out, held apart from the audience.</dd>
+      </dlentry>
+    </dl>
+    <p>Each of these needs words quoted from the listing. An entry whose quotation cannot be found
+      in the listing is discarded.</p>
   </conbody>
 </concept>

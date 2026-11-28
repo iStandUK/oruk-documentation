@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="open-to-everyone" xml:lang="en-GB">
+  <title>“Open to everyone” is not an audience</title>
+  <shortdesc>Words such as “all ages and abilities” say that nobody is kept out; they are recorded, but never offered as a group to choose.</shortdesc>
+  <conbody>
+    <p>About one listing in five in the pilot says, somewhere, that it is open to everybody:
+      “everyone welcome”, “all ages”, “all abilities”, “open to all”.</p>
+    <p>An audience names some people and not others. These words name nobody in particular, so
+      treating them as an audience causes two faults:</p>
+    <ul>
+      <li>They appear as choices beside real audiences. In an early trial a person
+        searching was offered “all ages and abilities” and “all abilities and ages” as two
+        separate groups to pick from.</li>
+      <li>A person who chooses “older people” loses every class that says “all ages
+        welcome”, although they could go to it.</li>
+    </ul>
+    <p>So the form the language model fills in now has a separate place for these words. A listing
+      can have both: “for carers, all ages welcome” is for carers, and is open to carers of any
+      age.</p>
+    <p>The model does not always file them correctly. A simple wording rule is applied
+      afterwards: only plain statements such as “everyone” or “all abilities” count, and
+      anything that names a group, such as “anyone aged 18 or over”, does not.</p>
+  </conbody>
+</concept>

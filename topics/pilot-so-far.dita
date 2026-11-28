@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="pilot-so-far" xml:lang="en-GB">
+  <title>What the pilot has shown so far</title>
+  <shortdesc>Figures from the pilot on six directories at the end of November 2026; none of the categories has been reviewed by a person.</shortdesc>
+  <refbody>
+    <table frame="all" rowsep="1" colsep="1">
+      <title>The pilot in figures, 28 November 2026</title>
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2*"/><colspec colname="c2" colwidth="3*"/>
+        <thead>
+          <row><entry>Matter</entry><entry>Figure</entry></row>
+        </thead>
+        <tbody>
+          <row><entry>Listings in the pilot</entry><entry>About 12,650, from six directories</entry></row>
+          <row><entry>Restating every listing</entry><entry>About a day on one computer; every listing was restated</entry></row>
+          <row><entry>Quoted reasons found word for word in the listing</entry><entry>96 in every 100; the rest are discarded</entry></row>
+          <row><entry>Listings that say they are open to everyone</entry><entry>About one in five</entry></row>
+          <row><entry>Proposed groups for what happens</entry><entry>52</entry></row>
+          <row><entry>Proposed groups for what a service is about</entry><entry>85</entry></row>
+          <row><entry>Proposed groups for what a service helps with</entry><entry>73</entry></row>
+          <row><entry>Phrases that fit one of those proposed groups</entry><entry>About two in three</entry></row>
+          <row><entry>Pairs of proposed categories that may be one thing named twice</entry><entry>28, awaiting a decision</entry></row>
+        </tbody>
+      </tgroup>
+    </table>
+    <section>
+      <title>What these figures do not show</title>
+      <ul>
+        <li>No person has reviewed a category, a name or a definition. All are proposals made by
+          a computer.</li>
+        <li>About one phrase in three fits no proposed group, so it cannot yet be used to narrow a
+          search.</li>
+        <li>The trial search has not been measured against a set of questions with known good
+          answers judged by people.</li>
+      </ul>
+    </section>
+  </refbody>
+</reference>
