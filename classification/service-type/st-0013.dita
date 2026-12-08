@@ -7,6 +7,7 @@
   <shortdesc>Getting pre-loved clothes and household goods, and help with shopping and errands.</shortdesc>
   <conbody>
     <note type="attention">Draft group. Groups are a convenience for browsing the draft: the hierarchy was proposed by a second clustering pass and named by a language model, and no person has reviewed it.</note>
+    <fig><title>Second-hand goods and shopping help: the group as a tree</title><svg-container><svgref href="st-0013-tree.svg"/></svg-container></fig>
     <section><title>Categories in this group (2)</title><ul><li><xref keyref="st-0037"/>: Receiving, donating or swapping pre-loved clothing, furniture and household items, including upcycling and swap shops.</li><li><xref keyref="st-0038"/>: Getting help with the weekly shop, errands or shopping trips, and shopping at community or charity shops.</li></ul></section>
     <section><title>Where it sits</title><p>Part of the dimension <xref keyref="svc-overview"/>.</p></section>
   </conbody>

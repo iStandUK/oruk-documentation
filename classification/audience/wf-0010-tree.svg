@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="oruk-vis" viewBox="0 0 272 180" width="272" height="180" style="max-width:272px" font-family="Arial, Helvetica, sans-serif">
+<title>Parents and carers: the group as a tree</title>
+<desc>A tree. The group Parents and carers is at the top and its 3 categories are below it, each a link to its page.</desc>
+<style>.oruk-vis a:any-link text{text-decoration:underline}.oruk-vis a .hit{fill:#ffffff;fill-opacity:0}.oruk-vis a:focus .hit,.oruk-vis a:hover .hit{fill:#FFDD00;fill-opacity:1}.oruk-vis a:focus text,.oruk-vis a:hover text{fill:#0b0c0c}.oruk-vis a:focus .blade,.oruk-vis a:hover .blade{stroke:#0b0c0c;stroke-width:3}.oruk-vis a:focus{outline:none}</style>
+<rect width="272" height="180" fill="#ffffff"/>
+<g aria-hidden="true" fill="none" stroke="#8C8A84" stroke-width="1.2"><path d="M36,54 V135"/><path d="M36,71 H62"/><path d="M36,103 H62"/><path d="M36,135 H62"/></g>
+<a href="wf-0010.html"><title>Parents and carers</title><desc>A group of 3 categories. Parents, guardians and carers of children, with some couples and partners.</desc><rect class="blade" x="16" y="16" width="240" height="38" rx="6" fill="#E6EBF4" stroke="#003888"/><text x="30" y="41" font-size="15" font-weight="bold" fill="#002255">Parents and carers</text></a>
+<a href="wf-0034.html"><title>Couples and partners</title><desc>Couples, partners, spouses and people looking at relationships, including friends and partners of group members.</desc><rect class="hit" x="62" y="59" width="156" height="23"/><text x="66" y="76" font-size="14" fill="#2C2C2A">Couples and partners</text></a>
+<a href="wf-0085.html"><title>Parents and carers</title><desc>Parents, carers and other family adults (such as grandparents or childminders) who look after children, including parent carers of children with additional needs.</desc><rect class="hit" x="62" y="91" width="141" height="23"/><text x="66" y="108" font-size="14" fill="#2C2C2A">Parents and carers</text></a>
+<a href="wf-0087.html"><title>Parents and guardians</title><desc>Parents and guardians as a group, including single parents, fathers and parents who are worried, isolated or seeking company.</desc><rect class="hit" x="62" y="123" width="163" height="23"/><text x="66" y="140" font-size="14" fill="#2C2C2A">Parents and guardians</text></a>
+</svg>

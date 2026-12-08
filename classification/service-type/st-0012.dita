@@ -7,6 +7,7 @@
   <shortdesc>Outdoor activities involving growing, gardening, allotments, wildlife and conservation.</shortdesc>
   <conbody>
     <note type="attention">Draft group. Groups are a convenience for browsing the draft: the hierarchy was proposed by a second clustering pass and named by a language model, and no person has reviewed it.</note>
+    <fig><title>Gardening and nature activities: the group as a tree</title><svg-container><svgref href="st-0012-tree.svg"/></svg-container></fig>
     <section><title>Categories in this group (2)</title><ul><li><xref keyref="st-0043"/>: Taking part in wildlife watching, surveys, habitat management and practical conservation work that protects local nature.</li><li><xref keyref="st-0044"/>: Visiting gardens, taking part in community gardening, allotment and growing sessions, and related talks and plant services.</li></ul></section>
     <section><title>Where it sits</title><p>Part of the dimension <xref keyref="svc-overview"/>.</p></section>
   </conbody>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="oruk-vis" viewBox="0 0 279 180" width="279" height="180" style="max-width:279px" font-family="Arial, Helvetica, sans-serif">
+<title>Older people and carers: the group as a tree</title>
+<desc>A tree. The group Older people and carers is at the top and its 3 categories are below it, each a link to its page.</desc>
+<style>.oruk-vis a:any-link text{text-decoration:underline}.oruk-vis a .hit{fill:#ffffff;fill-opacity:0}.oruk-vis a:focus .hit,.oruk-vis a:hover .hit{fill:#FFDD00;fill-opacity:1}.oruk-vis a:focus text,.oruk-vis a:hover text{fill:#0b0c0c}.oruk-vis a:focus .blade,.oruk-vis a:hover .blade{stroke:#0b0c0c;stroke-width:3}.oruk-vis a:focus{outline:none}</style>
+<rect width="279" height="180" fill="#ffffff"/>
+<g aria-hidden="true" fill="none" stroke="#8C8A84" stroke-width="1.2"><path d="M36,54 V135"/><path d="M36,71 H62"/><path d="M36,103 H62"/><path d="M36,135 H62"/></g>
+<a href="wf-0012.html"><title>Older people and carers</title><desc>A group of 3 categories. Older people, including those with dementia, and the unpaid carers and families who support them.</desc><rect class="blade" x="16" y="16" width="240" height="38" rx="6" fill="#E6EBF4" stroke="#003888"/><text x="30" y="41" font-size="15" font-weight="bold" fill="#002255">Older people and carers</text></a>
+<a href="wf-0021.html"><title>Older people</title><desc>People described by age as older, typically over 55, 60, 65 or 75, including those with age-related frailty or conditions.</desc><rect class="hit" x="62" y="59" width="97" height="23"/><text x="66" y="76" font-size="14" fill="#2C2C2A">Older people</text></a>
+<a href="wf-0024.html"><title>People living with dementia</title><desc>People who have dementia or are affected by it, including those with advanced dementia.</desc><rect class="hit" x="62" y="91" width="207" height="23"/><text x="66" y="108" font-size="14" fill="#2C2C2A">People living with dementia</text></a>
+<a href="wf-0041.html"><title>Carers</title><desc>Unpaid or informal carers described simply as carers, including foster carers, former carers and partners who care.</desc><rect class="hit" x="62" y="123" width="54" height="23"/><text x="66" y="140" font-size="14" fill="#2C2C2A">Carers</text></a>
+</svg>

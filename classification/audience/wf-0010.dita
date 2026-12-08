@@ -7,6 +7,7 @@
   <shortdesc>Parents, guardians and carers of children, with some couples and partners.</shortdesc>
   <conbody>
     <note type="attention">Draft group. Groups are a convenience for browsing the draft: the hierarchy was proposed by a second clustering pass and named by a language model, and no person has reviewed it.</note>
+    <fig><title>Parents and carers: the group as a tree</title><svg-container><svgref href="wf-0010-tree.svg"/></svg-container></fig>
     <section><title>Categories in this group (3)</title><ul><li><xref keyref="wf-0034"/>: Couples, partners, spouses and people looking at relationships, including friends and partners of group members.</li><li><xref keyref="wf-0085"/>: Parents, carers and other family adults (such as grandparents or childminders) who look after children, including parent carers of children with additional needs.</li><li><xref keyref="wf-0087"/>: Parents and guardians as a group, including single parents, fathers and parents who are worried, isolated or seeking company.</li></ul></section>
     <section><title>Fits less well</title><p>The grouping step marked these as fitting the group less well than the others:</p><ul><li><xref keyref="wf-0034"/></li></ul></section>
     <section><title>Where it sits</title><p>Part of the dimension <xref keyref="aud-overview"/>.</p></section>

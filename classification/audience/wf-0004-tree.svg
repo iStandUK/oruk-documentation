@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="oruk-vis" viewBox="0 0 323 180" width="323" height="180" style="max-width:323px" font-family="Arial, Helvetica, sans-serif">
+<title>Open to everyone: the group as a tree</title>
+<desc>A tree. The group Open to everyone is at the top and its 3 categories are below it, each a link to its page.</desc>
+<style>.oruk-vis a:any-link text{text-decoration:underline}.oruk-vis a .hit{fill:#ffffff;fill-opacity:0}.oruk-vis a:focus .hit,.oruk-vis a:hover .hit{fill:#FFDD00;fill-opacity:1}.oruk-vis a:focus text,.oruk-vis a:hover text{fill:#0b0c0c}.oruk-vis a:focus .blade,.oruk-vis a:hover .blade{stroke:#0b0c0c;stroke-width:3}.oruk-vis a:focus{outline:none}</style>
+<rect width="323" height="180" fill="#ffffff"/>
+<g aria-hidden="true" fill="none" stroke="#8C8A84" stroke-width="1.2"><path d="M36,54 V135"/><path d="M36,71 H62"/><path d="M36,103 H62"/><path d="M36,135 H62"/></g>
+<a href="wf-0004.html"><title>Open to everyone</title><desc>A group of 3 categories. Services open to people of any age or ability, or to general groups such as men, club members and those wanting to meet people.</desc><rect class="blade" x="16" y="16" width="240" height="38" rx="6" fill="#E6EBF4" stroke="#003888"/><text x="30" y="41" font-size="15" font-weight="bold" fill="#002255">Open to everyone</text></a>
+<a href="wf-0033.html"><title>People wanting to meet new people</title><desc>People who want to make friends, widen their social circle or get out of the house for company and social activity.</desc><rect class="hit" x="62" y="59" width="250" height="23"/><text x="66" y="76" font-size="14" fill="#2C2C2A">People wanting to meet new people</text></a>
+<a href="wf-0052.html"><title>Men</title><desc>Services aimed at men or male-only groups, whatever their age or background.</desc><rect class="hit" x="62" y="91" width="32" height="23"/><text x="66" y="108" font-size="14" fill="#2C2C2A">Men</text></a>
+<a href="wf-0091.html"><title>Club or group members</title><desc>Services for the members of a club, society or group, including those that say whether non-members may also take part.</desc><rect class="hit" x="62" y="123" width="163" height="23"/><text x="66" y="140" font-size="14" fill="#2C2C2A">Club or group members</text></a>
+</svg>

@@ -7,6 +7,7 @@
   <shortdesc>Vulnerable people facing homelessness, poverty, displacement or urgent distress.</shortdesc>
   <conbody>
     <note type="attention">Draft group. Groups are a convenience for browsing the draft: the hierarchy was proposed by a second clustering pass and named by a language model, and no person has reviewed it.</note>
+    <fig><title>People in hardship or crisis: the group as a tree</title><svg-container><svgref href="wf-0007-tree.svg"/></svg-container></fig>
     <section><title>Categories in this group (5)</title><ul><li><xref keyref="wf-0036"/>: People described generally as vulnerable or at risk, including those needing help to stay safe at home, with no single condition named.</li><li><xref keyref="wf-0046"/>: People who are homeless, sleeping rough or at risk of losing their home.</li><li><xref keyref="wf-0047"/>: People who have fled their country and are seeking or have been granted protection, including unaccompanied asylum-seeking children.</li><li><xref keyref="wf-0071"/>: Individuals and families struggling with money, on a low income or means-tested benefits, or otherwise in need of material help.</li><li><xref keyref="wf-0072"/>: People in urgent need, crisis or extreme distress who need immediate help, including children at serious risk of harm.</li></ul></section>
     <section><title>Where it sits</title><p>Part of the dimension <xref keyref="aud-overview"/>.</p></section>
   </conbody>
