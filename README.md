@@ -66,12 +66,15 @@ To build the executive summary instead, into its own folder:
 ## The draft service classification (a demonstrator)
 
 `service-classification.ditamap` publishes the classification that the pilot pipeline discovered from real
-directory data, as **a draft for people to review**. It is not a release: the names are model-made, no person has
-reviewed a category, and the identifiers are cluster numbers of one run.
+directory data, as **a draft for people to review**. It is not a release: the names are model-made, and a person has
+made only the decisions recorded in the register of categories (merges, withdrawals, renames, and "is a kind of" and
+"overlaps" links). The identifiers (`st-0042`, `wf-0042`, `el-0042`) are the register's: they survive renaming and
+re-clustering, but are not yet for use outside the project because no version has been released.
 
 - **Every category is a concept topic** (`classification/service-type/`, `audience/`, `eligibility/`): name,
   one-sentence definition, what belongs, what does not (each linking to the category it belongs in), how people ask
-  for it, its group, the needs that point at it, and the evidence and review flags.
+  for it, its group, the categories a person has linked it to, the needs that point at it, the decisions made about
+  it, and the evidence and review flags. `classification/review/decisions.dita` lists every decision.
 - **The map follows the hierarchy**: a part for each dimension, a chapter for each group, the categories beneath
   it. It also carries the needs (each a concept that links to its categories and back), the needs-test results,
   the review queue, and the method, reusing the guide's own topics. A `reltable` links categories that are easily
@@ -84,10 +87,11 @@ reviewed a category, and the identifiers are cluster numbers of one run.
   does not read them from concept topics (see `classification/machine-readable.dita`).
 
 Everything under `classification/` except `how-to-read.dita` and `machine-readable.dita`, and the bookmap, is
-**generated; do not edit it by hand.** Regenerate it from a pilot run's folder with the exporter in oruk-enrich:
+**generated; do not edit it by hand.** Regenerate it from a pilot run's folder and its register with the exporter in
+oruk-enrich:
 
 ```powershell
-python ..\oruk-enrich\extract\export_dita.py --pilot-dir <oruk-data\pilot-2> --out . --date 2026-11-23
+python ..\oruk-enrich\extract\export_dita.py --pilot-dir <oruk-data\pilot-5> --register <oruk-data\pilot-5\register> --out . --date 2026-12-08
 .\build-classification.ps1 -SiteUrl https://<where the site will be published>/
 ```
 
