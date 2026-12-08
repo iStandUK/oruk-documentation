@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="simple-and-semantic" xml:lang="en-GB">
+  <title>Simple search and search by meaning, side by side</title>
+  <shortdesc>The trial search shows a simple search of the listings' own words beside a search by meaning, so that a person can see what this work changes; it does not measure which is better.</shortdesc>
+  <conbody>
+    <p>The trial search page has three tabs: “Simple search”, “Semantic search” and
+      “Comparison”. A search opens on simple search. A banner marks the page as an early trial
+      (“Alpha”) and says it is not a real service.</p>
+    <dl>
+      <dlentry>
+        <dt>Simple search</dt>
+        <dd>Does what a directory could do without this work. It matches the words typed against
+          each listing's own name and description, and a match in the name counts for more. It
+          uses nothing the project has made: no restated listings, no categories and no map of
+          meaning.</dd>
+      </dlentry>
+      <dlentry>
+        <dt>Semantic search</dt>
+        <dd>Searches by meaning. It matches the words against the listing, its restated
+          activities and the names of its categories. It also places the question on the map of
+          meaning and finds the nearest activities, so it can find a listing whose wording is
+          nothing like the question. The two kinds of match are joined into one list. This is the
+          search that offers the choices for narrowing the results.</dd>
+      </dlentry>
+      <dlentry>
+        <dt>Comparison</dt>
+        <dd>Shows the first ten results of each search side by side.</dd>
+      </dlentry>
+    </dl>
+    <p>On every tab, each result carries a small mark that says how far search by meaning moves
+      it. “+7” in green means search by meaning puts it seven places higher than simple search;
+      “−8” in red means eight places lower. “new” means simple search does not find it at all.
+      Places are counted over each search's whole list, so a mark on a later page still compares
+      like with like.</p>
+    <section>
+      <title>What the comparison shows, and what it does not</title>
+      <p>It shows, for one question at a time, where the two searches differ: which listings
+        only search by meaning finds, and which it moves up or down.</p>
+      <p>It does not show which list is better. A listing moved up is not necessarily a better
+        answer. No result from running a set of questions through both searches has been
+        recorded, and no person has judged the two lists against each other.</p>
+    </section>
+  </conbody>
+</concept>

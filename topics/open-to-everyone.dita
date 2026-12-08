@@ -21,5 +21,13 @@
     <p>The model does not always file them correctly. A simple wording rule is applied
       afterwards: only plain statements such as “everyone” or “all abilities” count, and
       anything that names a group, such as “anyone aged 18 or over”, does not.</p>
+    <p>The project owner has also withdrawn the three proposed audiences that said only this:
+      “All ages and abilities”, “People of all ages” and “People of all abilities”. So the
+      classification now has no audience meaning “everybody”.</p>
+    <p>The model sometimes still files these words as an audience. The trial search tells them
+      apart by their wording before it looks for a category. An answer counts as open to everyone
+      only when every word in it says so, such as “people of all abilities” or “members of the
+      public”. “Players of all ages” names players, so it is treated as an audience. Without this
+      step, “all ages” would be put in the nearest real audience.</p>
   </conbody>
 </concept>

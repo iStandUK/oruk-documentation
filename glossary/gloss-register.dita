@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glossentry PUBLIC "-//OASIS//DTD DITA Glossary Entry//EN" "glossentry.dtd">
+<glossentry id="gloss-register" xml:lang="en-GB">
+  <glossterm>register</glossterm>
+  <glossdef>The list in which the proposed categories are kept, each with an identifier that never changes and a record of the decisions a person has made about it.</glossdef>
+</glossentry>
