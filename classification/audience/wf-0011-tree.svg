@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="oruk-vis" viewBox="0 0 396 148" width="396" height="148" style="max-width:396px" font-family="Arial, Helvetica, sans-serif">
+<title>People affected by crime or abuse: the group as a tree</title>
+<desc>A tree. The group People affected by crime or abuse is at the top and its 2 categories are below it, each a link to its page.</desc>
+<style>.oruk-vis a:any-link text{text-decoration:underline}.oruk-vis a .hit{fill:#ffffff;fill-opacity:0}.oruk-vis a:focus .hit,.oruk-vis a:hover .hit{fill:#FFDD00;fill-opacity:1}.oruk-vis a:focus text,.oruk-vis a:hover text{fill:#0b0c0c}.oruk-vis a:focus .blade,.oruk-vis a:hover .blade{stroke:#0b0c0c;stroke-width:3}.oruk-vis a:focus{outline:none}</style>
+<rect width="396" height="148" fill="#ffffff"/>
+<g aria-hidden="true" fill="none" stroke="#8C8A84" stroke-width="1.2"><path d="M36,54 V103"/><path d="M36,71 H62"/><path d="M36,103 H62"/></g>
+<a href="wf-0011.html"><title>People affected by crime or abuse</title><desc>A group of 2 categories. Offenders, victims of crime and survivors of domestic, sexual or other abuse.</desc><rect class="blade" x="16" y="16" width="295" height="38" rx="6" fill="#E6EBF4" stroke="#003888"/><text x="30" y="41" font-size="15" font-weight="bold" fill="#002255">People affected by crime or abuse</text></a>
+<a href="wf-0017.html"><title>People in or affected by criminal justice</title><desc>Offenders, ex-offenders and people in prison or on probation, together with victims of crime and their families.</desc><rect class="hit" x="62" y="59" width="308" height="23"/><text x="66" y="76" font-size="14" fill="#2C2C2A">People in or affected by criminal justice</text></a>
+<a href="wf-0018.html"><title>People affected by domestic or sexual abuse</title><desc>Survivors and victims of domestic abuse, sexual violence, stalking or childhood abuse, and those worried about someone else being abused.</desc><rect class="hit" x="62" y="91" width="323" height="23"/><text x="66" y="108" font-size="14" fill="#2C2C2A">People affected by domestic or sexual abuse</text></a>
+</svg>

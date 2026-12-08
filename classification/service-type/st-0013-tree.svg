@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="oruk-vis" viewBox="0 0 366 148" width="366" height="148" style="max-width:366px" font-family="Arial, Helvetica, sans-serif">
+<title>Second-hand goods and shopping help: the group as a tree</title>
+<desc>A tree. The group Second-hand goods and shopping help is at the top and its 2 categories are below it, each a link to its page.</desc>
+<style>.oruk-vis a:any-link text{text-decoration:underline}.oruk-vis a .hit{fill:#ffffff;fill-opacity:0}.oruk-vis a:focus .hit,.oruk-vis a:hover .hit{fill:#FFDD00;fill-opacity:1}.oruk-vis a:focus text,.oruk-vis a:hover text{fill:#0b0c0c}.oruk-vis a:focus .blade,.oruk-vis a:hover .blade{stroke:#0b0c0c;stroke-width:3}.oruk-vis a:focus{outline:none}</style>
+<rect width="366" height="148" fill="#ffffff"/>
+<g aria-hidden="true" fill="none" stroke="#8C8A84" stroke-width="1.2"><path d="M36,54 V103"/><path d="M36,71 H62"/><path d="M36,103 H62"/></g>
+<a href="st-0013.html"><title>Second-hand goods and shopping help</title><desc>A group of 2 categories. Getting pre-loved clothes and household goods, and help with shopping and errands.</desc><rect class="blade" x="16" y="16" width="312" height="38" rx="6" fill="#E6EBF4" stroke="#003888"/><text x="30" y="41" font-size="15" font-weight="bold" fill="#002255">Second-hand goods and shopping help</text></a>
+<a href="st-0037.html"><title>Second-hand clothes and household goods</title><desc>Receiving, donating or swapping pre-loved clothing, furniture and household items, including upcycling and swap shops.</desc><rect class="hit" x="62" y="59" width="294" height="23"/><text x="66" y="76" font-size="14" fill="#2C2C2A">Second-hand clothes and household goods</text></a>
+<a href="st-0038.html"><title>Shopping help and errands</title><desc>Getting help with the weekly shop, errands or shopping trips, and shopping at community or charity shops.</desc><rect class="hit" x="62" y="91" width="192" height="23"/><text x="66" y="108" font-size="14" fill="#2C2C2A">Shopping help and errands</text></a>
+</svg>

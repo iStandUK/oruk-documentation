@@ -7,6 +7,7 @@
   <shortdesc>Offenders, victims of crime and survivors of domestic, sexual or other abuse.</shortdesc>
   <conbody>
     <note type="attention">Draft group. Groups are a convenience for browsing the draft: the hierarchy was proposed by a second clustering pass and named by a language model, and no person has reviewed it.</note>
+    <fig><title>People affected by crime or abuse: the group as a tree</title><svg-container><svgref href="wf-0011-tree.svg"/></svg-container></fig>
     <section><title>Categories in this group (2)</title><ul><li><xref keyref="wf-0017"/>: Offenders, ex-offenders and people in prison or on probation, together with victims of crime and their families.</li><li><xref keyref="wf-0018"/>: Survivors and victims of domestic abuse, sexual violence, stalking or childhood abuse, and those worried about someone else being abused.</li></ul></section>
     <section><title>Where it sits</title><p>Part of the dimension <xref keyref="aud-overview"/>.</p></section>
   </conbody>

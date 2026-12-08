@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="oruk-vis" viewBox="0 0 401 148" width="401" height="148" style="max-width:401px" font-family="Arial, Helvetica, sans-serif">
+<title>Mobility equipment and community transport: the group as a tree</title>
+<desc>A tree. The group Mobility equipment and community transport is at the top and its 2 categories are below it, each a link to its page.</desc>
+<style>.oruk-vis a:any-link text{text-decoration:underline}.oruk-vis a .hit{fill:#ffffff;fill-opacity:0}.oruk-vis a:focus .hit,.oruk-vis a:hover .hit{fill:#FFDD00;fill-opacity:1}.oruk-vis a:focus text,.oruk-vis a:hover text{fill:#0b0c0c}.oruk-vis a:focus .blade,.oruk-vis a:hover .blade{stroke:#0b0c0c;stroke-width:3}.oruk-vis a:focus{outline:none}</style>
+<rect width="401" height="148" fill="#ffffff"/>
+<g aria-hidden="true" fill="none" stroke="#8C8A84" stroke-width="1.2"><path d="M36,54 V103"/><path d="M36,71 H62"/><path d="M36,103 H62"/></g>
+<a href="st-0006.html"><title>Mobility equipment and community transport</title><desc>A group of 2 categories. Equipment that helps disabled people with mobility and daily living, and transport services that help people get to appointments and activities.</desc><rect class="blade" x="16" y="16" width="368" height="38" rx="6" fill="#E6EBF4" stroke="#003888"/><text x="30" y="41" font-size="15" font-weight="bold" fill="#002255">Mobility equipment and community transport</text></a>
+<a href="st-0055.html"><title>Adaptive and mobility equipment</title><desc>Getting, trying, hiring or adapting equipment, aids and clothing that help disabled people with mobility, sensory needs and daily living.</desc><rect class="hit" x="62" y="59" width="236" height="23"/><text x="66" y="76" font-size="14" fill="#2C2C2A">Adaptive and mobility equipment</text></a>
+<a href="st-0078.html"><title>Community transport and rides</title><desc>Getting transport such as dial-a-ride, shuttle buses, minibuses or volunteer car rides to appointments, social events and other places.</desc><rect class="hit" x="62" y="91" width="221" height="23"/><text x="66" y="108" font-size="14" fill="#2C2C2A">Community transport and rides</text></a>
+</svg>

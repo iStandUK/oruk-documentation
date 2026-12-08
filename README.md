@@ -80,6 +80,12 @@ re-clustering, but are not yet for use outside the project because no version ha
   the review queue, and the method, reusing the guide's own topics. Each category lists the categories the model's
   draft says are easily confused with it. These are on the pages, not in a `reltable`: plugin 1.5 publishes every
   `reltable` row as `skos:related`, and no person has made these links.
+- **Diagrams.** Each dimension's overview shows its groups as a fan (`<dimension>/*-overview-fan.svg`), and each group's
+  page shows the group as a tree (`<dimension>/*-tree.svg`), with the decided "is a kind of" and "overlaps" links under
+  each category. They are static SVG, with no script, written by oruk-enrich's `extract/export_svg.py`. Every group and
+  category in them is a link to its page. A topic pulls the SVG in with `<svgref>`, and the plugin places it in the page,
+  so the links work and can be reached by keyboard. In the print document the plugin points the same links at the
+  categories in the document.
 - **Cross-references are keyrefs throughout.** `classification/schemes/*.ditamap` are DITA subject schemes: they
   define a key for every group and category (pointing at its topic) and carry the hierarchy.
 - **SKOS.** The build's `govuk.skos` switch turns each subject scheme into `vocab/<dimension>.ttl` and `.jsonld`

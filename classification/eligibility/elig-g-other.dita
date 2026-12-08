@@ -7,6 +7,7 @@
   <shortdesc>These categories sit alone in the clustering hierarchy, so the grouping step named no group for them. A person deciding the final structure would place each one.</shortdesc>
   <conbody>
     <note type="attention">Draft group. Groups are a convenience for browsing the draft: the hierarchy was proposed by a second clustering pass and named by a language model, and no person has reviewed it.</note>
+    <fig><title>Categories not yet in a group: the group as a tree</title><svg-container><svgref href="elig-g-other-tree.svg"/></svg-container></fig>
     <section><title>Categories in this group (4)</title><ul><li><xref keyref="el-0009"/>: Services open to people on a low income, in receipt of benefits, or in financial hardship.</li><li><xref keyref="el-0010"/>: The service covers a small local area defined by a named road, lane, close, way or housing estate within a Shropshire town or village.</li><li><xref keyref="el-0030"/>: Conditions about a person's difficult life experiences or risks, such as abuse, bereavement, stalking or crisis, including who is not suitable because of them.</li><li><xref keyref="el-0031"/>: Services for people who care for a relative or friend who is ill, disabled or has additional needs, or who are significantly affected by their caring role.</li></ul></section>
     <section><title>Where it sits</title><p>Part of the dimension <xref keyref="elig-overview"/>.</p></section>
   </conbody>

@@ -7,6 +7,7 @@
   <shortdesc>People affected by mental ill health, low mood or drug and alcohol use, and those close to them.</shortdesc>
   <conbody>
     <note type="attention">Draft group. Groups are a convenience for browsing the draft: the hierarchy was proposed by a second clustering pass and named by a language model, and no person has reviewed it.</note>
+    <fig><title>People with mental health or substance problems: the group as a tree</title><svg-container><svgref href="wf-0003-tree.svg"/></svg-container></fig>
     <section><title>Categories in this group (3)</title><ul><li><xref keyref="wf-0048"/>: People with a drug or alcohol problem, and family members or others affected by someone else's substance use.</li><li><xref keyref="wf-0064"/>: People experiencing anxiety, stress, depression or low mood, often with feelings of overwhelm or a need for a safe, quiet space.</li><li><xref keyref="wf-0066"/>: Women and girls with mental health problems, including crisis, self-harm and mental health difficulties linked to motherhood.</li></ul></section>
     <section><title>Where it sits</title><p>Part of the dimension <xref keyref="aud-overview"/>.</p></section>
   </conbody>

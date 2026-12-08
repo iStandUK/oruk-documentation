@@ -86,6 +86,17 @@
       </ul>
     </section>
     <section>
+      <title>The diagrams</title>
+      <p>Each dimension's first page shows its groups as a fan: one blade for each group, as wide as the number
+        of categories the group holds, with the group names listed beside it. Each group's page shows the group
+        as a tree: the group at the top and its categories below it. Under a category, the tree shows the links
+        a person has decided: another category it <i>is a kind of</i>, one it <i>has as a kind</i>, or one it
+        <i>overlaps</i>.</p>
+      <p>Every name in a diagram is a link to its page, and you can move through the links with the keyboard
+        in reading order. The same facts are in the text of the pages: the overview's table of groups, the
+        group's list of categories and each category's own page.</p>
+    </section>
+    <section>
       <title>Where to go next</title>
       <ul>
         <li><xref keyref="read-this-first"/></li>
