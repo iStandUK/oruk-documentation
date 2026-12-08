@@ -26,6 +26,11 @@
             named, the page says so instead of linking.</dd>
         </dlentry>
         <dlentry>
+          <dt>Easily confused with</dt>
+          <dd>Categories the language model's draft says are easily confused with this one, usually because
+            something that belongs in one is named in the other. No person has checked these pairs.</dd>
+        </dlentry>
+        <dlentry>
           <dt>How people might ask for it</dt>
           <dd>Everyday search phrases for the category. They are also the page's search keywords.</dd>
         </dlentry>

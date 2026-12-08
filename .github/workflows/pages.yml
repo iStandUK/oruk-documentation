@@ -7,8 +7,9 @@ name: pages
 #   out/classification/      the draft service classification, with its SKOS (vocab/)
 # Each folder holds the website, the print document and, when DesignSystemPDF is found, the PDF.
 #
-# The toolchain is downloaded at a pinned version and checked against a SHA-256 before it is used:
-# DITA-OT, the iStandUK GOV.UK DITA plugin and DesignSystemPDF. Nothing else is fetched.
+# The toolchain is downloaded at a pinned version and checked before it is used: DITA-OT and DesignSystemPDF
+# against a SHA-256, and the iStandUK GOV.UK DITA plugin against a SHA-256 when it is a release, or as the exact
+# commit of its repository while PLUGIN_COMMIT is set. Nothing else is fetched.
 on:
   push:
     branches: [main]
@@ -27,6 +28,10 @@ env:
   # SHA-256 of dita-ot-4.4.1.zip as published on the DITA-OT release page
   DITA_OT_SHA256: 154414c1debb548e923bf77e9a09019e249a8887680ff4bfbd8e137de9e8e250
   PLUGIN_VERSION: "1.4.1"
+  # The 1.5 candidate: the plugin's dev branch at this commit (the vocabularies work, iStandUK/govuk-dita-plugin#302),
+  # zipped here the way the plugin's release workflow zips a release. The classification's decided links need it.
+  # When 1.5.0 is released, set PLUGIN_VERSION to it and PLUGIN_COMMIT to "".
+  PLUGIN_COMMIT: 3dcfebdf2e80a9398a96e6810ff8fe5ca8ec97d7
   PDF_VERSION: "0.1.2"
   # the address the site is published at; the SKOS identifiers and the PDF's "available at" line use it
   SITE_URL: https://istanduk.github.io/oruk-documentation/
@@ -62,10 +67,26 @@ jobs:
           unzip -q dita-ot.zip
           echo "$PWD/dita-ot-${DITA_OT_VERSION}/bin" >> "$GITHUB_PATH"
 
-          gh release download "v${PLUGIN_VERSION}" --repo iStandUK/govuk-dita-plugin \
-            --pattern "org.istanduk.gov-uk-${PLUGIN_VERSION}.zip" --pattern "org.istanduk.gov-uk-${PLUGIN_VERSION}.zip.sha256"
-          sha256sum -c "org.istanduk.gov-uk-${PLUGIN_VERSION}.zip.sha256"
-          "dita-ot-${DITA_OT_VERSION}/bin/dita" install "./org.istanduk.gov-uk-${PLUGIN_VERSION}.zip"
+          if [ -n "${PLUGIN_COMMIT}" ]; then
+            # a commit, fetched by its full id, so its content is fixed as a checksum would fix it
+            git init -q plugin-src
+            git -C plugin-src fetch -q --depth 1 https://github.com/iStandUK/govuk-dita-plugin.git "${PLUGIN_COMMIT}"
+            git -C plugin-src checkout -q FETCH_HEAD
+            test "$(git -C plugin-src rev-parse HEAD)" = "${PLUGIN_COMMIT}"
+            plugin_zip="$PWD/org.istanduk.gov-uk-${PLUGIN_COMMIT:0:7}.zip"
+            (cd plugin-src/org.istanduk.gov-uk && zip -qr "$plugin_zip" . -x '.DS_Store' '*/.DS_Store')
+            unzip -l "$plugin_zip" | grep -q ' plugin.xml$'
+            echo "plugin: iStandUK/govuk-dita-plugin at ${PLUGIN_COMMIT}"
+          else
+            gh release download "v${PLUGIN_VERSION}" --repo iStandUK/govuk-dita-plugin \
+              --pattern "org.istanduk.gov-uk-${PLUGIN_VERSION}.zip" --pattern "org.istanduk.gov-uk-${PLUGIN_VERSION}.zip.sha256"
+            sha256sum -c "org.istanduk.gov-uk-${PLUGIN_VERSION}.zip.sha256"
+            plugin_zip="$PWD/org.istanduk.gov-uk-${PLUGIN_VERSION}.zip"
+          fi
+          "dita-ot-${DITA_OT_VERSION}/bin/dita" install "$plugin_zip"
+          # the classification's decided links (classification/skos-tables.xml) need the vocabularies work of 1.5
+          grep -q 'govuk.metadata.tables' "dita-ot-${DITA_OT_VERSION}/plugins/org.istanduk.gov-uk/plugin.xml" \
+            || { echo "this plugin has no govuk.metadata.tables, so the SKOS would lack the decided links"; exit 1; }
 
           gh release download "pdf-v${PDF_VERSION}" --repo iStandUK/govuk-dita-plugin \
             --pattern "designsystempdf-${PDF_VERSION}.zip" --pattern "designsystempdf-${PDF_VERSION}.zip.sha256"
@@ -84,7 +105,8 @@ jobs:
           dita --input=finding-services-by-meaning.ditamap --output=out/guide "${common[@]}"
           dita --input=executive-summary.ditamap --output=out/summary "${common[@]}"
           dita --input=service-classification.ditamap --output=out/classification "${common[@]}" \
-               -Dgovuk.skos=yes -Dgovuk.metadata=full -Dgovuk.site.url="${SITE_URL}classification/"
+               -Dgovuk.skos=yes -Dgovuk.metadata=full -Dgovuk.site.url="${SITE_URL}classification/" \
+               -Dgovuk.metadata.tables="$PWD/classification/skos-tables.xml" -Dgovuk.skos.keywords=hidden
           cp site/index.html out/index.html
 
       - name: Check what was built
@@ -97,6 +119,12 @@ jobs:
                    out/classification/vocab/eligibility.ttl; do
             test -s "$f" || { echo "::error::missing or empty: $f"; exit 1; }
           done
+          # the links a person decided reach the SKOS: "overlaps" as skos:related, and "is a kind of" as a second
+          # skos:broader beside the category's group
+          grep -q 'skos:related' out/classification/vocab/audience.ttl \
+            || { echo "::error::audience.ttl has no skos:related: the decided overlaps are missing"; exit 1; }
+          grep -q 'skos:broader <[^>]*>, <' out/classification/vocab/audience.ttl \
+            || { echo "::error::no category in audience.ttl has two broader concepts: the decided links are missing"; exit 1; }
           du -sh out out/*
 
       - name: Upload the site

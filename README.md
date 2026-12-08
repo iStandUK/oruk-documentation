@@ -77,28 +77,35 @@ re-clustering, but are not yet for use outside the project because no version ha
   it, and the evidence and review flags. `classification/review/decisions.dita` lists every decision.
 - **The map follows the hierarchy**: a part for each dimension, a chapter for each group, the categories beneath
   it. It also carries the needs (each a concept that links to its categories and back), the needs-test results,
-  the review queue, and the method, reusing the guide's own topics. A `reltable` links categories that are easily
-  confused with one another.
+  the review queue, and the method, reusing the guide's own topics. Each category lists the categories the model's
+  draft says are easily confused with it. These are on the pages, not in a `reltable`: plugin 1.5 publishes every
+  `reltable` row as `skos:related`, and no person has made these links.
 - **Cross-references are keyrefs throughout.** `classification/schemes/*.ditamap` are DITA subject schemes: they
   define a key for every group and category (pointing at its topic) and carry the hierarchy.
 - **SKOS.** The build's `govuk.skos` switch turns each subject scheme into `vocab/<dimension>.ttl` and `.jsonld`
   (a `skos:ConceptScheme`; groups are top concepts; categories are narrower concepts with label, definition and
-  notation). Alternative labels, `skos:related` and matches to other lists are not in the files yet: the plugin
-  does not read them from concept topics (see `classification/machine-readable.dita`).
+  notation). Every group and category states its address (`<site>/vocab/<dimension>.ttl#<key>`), so plugin 1.5
+  does not move it to the page's address. With plugin 1.5 or later the files also have the links a person decided:
+  "is a kind of" as `skos:broader` and `skos:narrower` (through this publication's own mapping table,
+  `classification/skos-tables.xml`, passed as `govuk.metadata.tables`) and "overlaps" as `skos:related`, both stated
+  on the categories in the subject schemes; and the "how people might ask" phrases as `skos:hiddenLabel`
+  (`govuk.skos.keywords=hidden`). Plugin 1.4 leaves these out. See `classification/machine-readable.dita`.
 
 Everything under `classification/` except `how-to-read.dita` and `machine-readable.dita`, and the bookmap, is
 **generated; do not edit it by hand.** Regenerate it from a pilot run's folder and its register with the exporter in
 oruk-enrich:
 
 ```powershell
-python ..\oruk-enrich\extract\export_dita.py --pilot-dir <oruk-data\pilot-5> --register <oruk-data\pilot-5\register> --out . --date 2026-12-08
+python ..\oruk-enrich\extract\export_dita.py --pilot-dir <oruk-data\pilot-5> --register <oruk-data\pilot-5\register> --out . --date 2026-12-08 --site-url https://<where the site will be published>/classification/
 .\build-classification.ps1 -SiteUrl https://<where the site will be published>/
 ```
 
 `-SiteUrl` defaults to where the website is published (see *The website*), so a local build gives the same SKOS
 identifiers as the published one, and the print document and PDF print that address as "available at". For a copy
 that should not claim an address, build with `-SiteUrl ""` (no SKOS, no page metadata, no address). The build needs
-plugin 1.4 or later (the SKOS switch arrived in 1.4). Without DesignSystemPDF it writes the website, `print.html` and
+plugin 1.4 or later (the SKOS switch arrived in 1.4), and 1.5 or later for the decided links and the search phrases
+in the SKOS. The exporter's `--site-url` and the build's `-SiteUrl` must be the same address, because the subject
+schemes state each concept's address. Without DesignSystemPDF it writes the website, `print.html` and
 the SKOS files but no PDF; pass its launcher with `-PdfCmd`. The PDF (tagged PDF/UA, with an outline and
 page-numbered cross-references) carries the standard document properties only; it does not embed the SKOS.
 
@@ -115,7 +122,10 @@ folder that the workflow `.github/workflows/pages.yml` builds on every push to `
 | `/classification/` | The draft service classification, with its print document, PDF and the SKOS files in `vocab/` |
 
 The workflow downloads DITA-OT, the GOV.UK DITA plugin and DesignSystemPDF at pinned versions and checks each against
-its SHA-256 before using it. `out/` is not committed: it is built in CI, and a local `build.ps1` or
+its SHA-256 before using it. Until plugin 1.5.0 is released, the plugin is instead the 1.5 candidate: its repository's
+`dev` branch at the commit in `PLUGIN_COMMIT`, fetched by its full id and zipped as a release would be. When 1.5.0 is
+released, set `PLUGIN_VERSION` to it and `PLUGIN_COMMIT` to `""`. The workflow fails if the built SKOS lacks the
+decided links. `out/` is not committed: it is built in CI, and a local `build.ps1` or
 `build-classification.ps1` writes the same kind of output into the same folder. Locally the guide builds into
 `out/` itself rather than `out/guide/`. To change the versions, edit the `env` block of the workflow. GitHub Pages must
 be set to **GitHub Actions** as its source (Settings, Pages).

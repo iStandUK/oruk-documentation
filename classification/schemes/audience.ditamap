@@ -5,258 +5,258 @@
 <subjectScheme id="audience" xml:lang="en-GB">
   <title>ORUK audience (draft from the pilot)</title>
   <subjectdef keys="wf-0001" href="../audience/wf-0001.dita">
-    <topicmeta><navtitle>People needing support at home</navtitle><shortdesc>Lonely or isolated people, those with housing needs and those wanting to live independently at home.</shortdesc></topicmeta>
+    <topicmeta><navtitle>People needing support at home</navtitle><shortdesc>Lonely or isolated people, those with housing needs and those wanting to live independently at home.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0001"/></topicmeta>
     <subjectdef keys="wf-0059" href="../audience/wf-0059.dita">
-      <topicmeta><navtitle>Lonely or isolated people</navtitle><shortdesc>People who feel lonely or socially isolated and could benefit from company, connection or support to reduce isolation.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Lonely or isolated people</navtitle><shortdesc>People who feel lonely or socially isolated and could benefit from company, connection or support to reduce isolation.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0059"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0065" href="../audience/wf-0065.dita">
-      <topicmeta><navtitle>People with housing needs</navtitle><shortdesc>People looking for, struggling to keep, or at risk of losing a home, along with housing-related phrases such as landlords and residential properties.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People with housing needs</navtitle><shortdesc>People looking for, struggling to keep, or at risk of losing a home, along with housing-related phrases such as landlords and residential properties.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0065"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0074" href="../audience/wf-0074.dita">
-      <topicmeta><navtitle>People living independently at home</navtitle><shortdesc>Adults, often older or with support needs, who want or need help to stay safely and independently in their own home.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People living independently at home</navtitle><shortdesc>Adults, often older or with support needs, who want or need help to stay safely and independently in their own home.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0074"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0002" href="../audience/wf-0002.dita">
-    <topicmeta><navtitle>Local residents and community</navtitle><shortdesc>People defined by where they live or by belonging to the wider community, including volunteers and the organisations they work with.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Local residents and community</navtitle><shortdesc>People defined by where they live or by belonging to the wider community, including volunteers and the organisations they work with.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0002"/></topicmeta>
     <subjectdef keys="wf-0060" href="../audience/wf-0060.dita">
-      <topicmeta><navtitle>Volunteers and voluntary organisations</navtitle><shortdesc>People who volunteer or want to volunteer, and the charities, community groups and other not-for-profit organisations that work with them.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Volunteers and voluntary organisations</navtitle><shortdesc>People who volunteer or want to volunteer, and the charities, community groups and other not-for-profit organisations that work with them.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0060"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0067" href="../audience/wf-0067.dita">
-      <topicmeta><navtitle>People living in Dorset</navtitle><shortdesc>People who live in Dorset or its districts and postcodes, with a few similar phrases naming other local areas.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People living in Dorset</navtitle><shortdesc>People who live in Dorset or its districts and postcodes, with a few similar phrases naming other local areas.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0067"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0069" href="../audience/wf-0069.dita">
-      <topicmeta><navtitle>People living in Lancashire</navtitle><shortdesc>People who live anywhere in Lancashire or one of its towns and rural areas, plus a few similar phrases naming North Lincolnshire.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People living in Lancashire</navtitle><shortdesc>People who live anywhere in Lancashire or one of its towns and rural areas, plus a few similar phrases naming North Lincolnshire.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0069"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0088" href="../audience/wf-0088.dita">
-      <topicmeta><navtitle>Everyone in the community</navtitle><shortdesc>The whole community or any member of it, without restriction to a particular group of people.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Everyone in the community</navtitle><shortdesc>The whole community or any member of it, without restriction to a particular group of people.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0088"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0003" href="../audience/wf-0003.dita">
-    <topicmeta><navtitle>People with mental health or substance problems</navtitle><shortdesc>People affected by mental ill health, low mood or drug and alcohol use, and those close to them.</shortdesc></topicmeta>
+    <topicmeta><navtitle>People with mental health or substance problems</navtitle><shortdesc>People affected by mental ill health, low mood or drug and alcohol use, and those close to them.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0003"/></topicmeta>
     <subjectdef keys="wf-0048" href="../audience/wf-0048.dita">
-      <topicmeta><navtitle>People affected by drugs or alcohol</navtitle><shortdesc>People with a drug or alcohol problem, and family members or others affected by someone else's substance use.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People affected by drugs or alcohol</navtitle><shortdesc>People with a drug or alcohol problem, and family members or others affected by someone else's substance use.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0048"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0064" href="../audience/wf-0064.dita">
-      <topicmeta><navtitle>People with anxiety, stress or low mood</navtitle><shortdesc>People experiencing anxiety, stress, depression or low mood, often with feelings of overwhelm or a need for a safe, quiet space.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People with anxiety, stress or low mood</navtitle><shortdesc>People experiencing anxiety, stress, depression or low mood, often with feelings of overwhelm or a need for a safe, quiet space.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0064"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0066" href="../audience/wf-0066.dita">
-      <topicmeta><navtitle>Women with mental health needs</navtitle><shortdesc>Women and girls with mental health problems, including crisis, self-harm and mental health difficulties linked to motherhood.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Women with mental health needs</navtitle><shortdesc>Women and girls with mental health problems, including crisis, self-harm and mental health difficulties linked to motherhood.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0066"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0004" href="../audience/wf-0004.dita">
-    <topicmeta><navtitle>Open to everyone</navtitle><shortdesc>Services open to people of any age or ability, or to general groups such as men, club members and those wanting to meet people.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Open to everyone</navtitle><shortdesc>Services open to people of any age or ability, or to general groups such as men, club members and those wanting to meet people.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0004"/></topicmeta>
     <subjectdef keys="wf-0033" href="../audience/wf-0033.dita">
-      <topicmeta><navtitle>People wanting to meet new people</navtitle><shortdesc>People who want to make friends, widen their social circle or get out of the house for company and social activity.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People wanting to meet new people</navtitle><shortdesc>People who want to make friends, widen their social circle or get out of the house for company and social activity.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0033"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0052" href="../audience/wf-0052.dita">
-      <topicmeta><navtitle>Men</navtitle><shortdesc>Services aimed at men or male-only groups, whatever their age or background.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Men</navtitle><shortdesc>Services aimed at men or male-only groups, whatever their age or background.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0052"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0091" href="../audience/wf-0091.dita">
-      <topicmeta><navtitle>Club or group members</navtitle><shortdesc>Services for the members of a club, society or group, including those that say whether non-members may also take part.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Club or group members</navtitle><shortdesc>Services for the members of a club, society or group, including those that say whether non-members may also take part.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0091"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0005" href="../audience/wf-0005.dita">
-    <topicmeta><navtitle>People facing serious illness or bereavement</navtitle><shortdesc>People affected by cancer, terminal illness or the death of someone close, and their families.</shortdesc></topicmeta>
+    <topicmeta><navtitle>People facing serious illness or bereavement</navtitle><shortdesc>People affected by cancer, terminal illness or the death of someone close, and their families.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0005"/></topicmeta>
     <subjectdef keys="wf-0029" href="../audience/wf-0029.dita">
-      <topicmeta><navtitle>People who are bereaved</navtitle><shortdesc>People grieving after the death of someone close, including those bereaved by suicide or sudden death and those who need practical help after a death.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People who are bereaved</navtitle><shortdesc>People grieving after the death of someone close, including those bereaved by suicide or sudden death and those who need practical help after a death.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0029"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0031" href="../audience/wf-0031.dita">
-      <topicmeta><navtitle>People with serious or terminal illness</navtitle><shortdesc>People with a life-limiting or advanced illness, or needing palliative and end-of-life care, and their families.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People with serious or terminal illness</navtitle><shortdesc>People with a life-limiting or advanced illness, or needing palliative and end-of-life care, and their families.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0031"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0032" href="../audience/wf-0032.dita">
-      <topicmeta><navtitle>People affected by cancer</navtitle><shortdesc>People who have or have had cancer, and the family, friends and carers who support them or have lost someone to it.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People affected by cancer</navtitle><shortdesc>People who have or have had cancer, and the family, friends and carers who support them or have lost someone to it.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0032"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0006" href="../audience/wf-0006.dita">
-    <topicmeta><navtitle>People with health conditions or injuries</navtitle><shortdesc>People living with, or recovering from, long-term, neurological, stroke, brain injury or other health problems.</shortdesc></topicmeta>
+    <topicmeta><navtitle>People with health conditions or injuries</navtitle><shortdesc>People living with, or recovering from, long-term, neurological, stroke, brain injury or other health problems.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0006"/></topicmeta>
     <subjectdef keys="wf-0022" href="../audience/wf-0022.dita">
-      <topicmeta><navtitle>People after stroke or brain injury</navtitle><shortdesc>People who have had a stroke, TIA or brain injury, with some nearby phrases about communication difficulties.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People after stroke or brain injury</navtitle><shortdesc>People who have had a stroke, TIA or brain injury, with some nearby phrases about communication difficulties.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0022"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0023" href="../audience/wf-0023.dita">
-      <topicmeta><navtitle>People recovering from injury or illness</navtitle><shortdesc>People getting back to health after an injury, surgery, illness or hospital stay, including rehabilitation after discharge.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People recovering from injury or illness</navtitle><shortdesc>People getting back to health after an injury, surgery, illness or hospital stay, including rehabilitation after discharge.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0023"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0026" href="../audience/wf-0026.dita">
-      <topicmeta><navtitle>People with long-term health conditions</navtitle><shortdesc>People living with ongoing or unspecified health conditions, including those with complex health needs.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People with long-term health conditions</navtitle><shortdesc>People living with ongoing or unspecified health conditions, including those with complex health needs.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0026"/><data name="skos:broader" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0056"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0027" href="../audience/wf-0027.dita">
-      <topicmeta><navtitle>People with neurological conditions</navtitle><shortdesc>People living with a named or general neurological condition such as Parkinson's, motor neurone disease, Huntington's or functional neurological disorder.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People with neurological conditions</navtitle><shortdesc>People living with a named or general neurological condition such as Parkinson's, motor neurone disease, Huntington's or functional neurological disorder.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0027"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0007" href="../audience/wf-0007.dita">
-    <topicmeta><navtitle>People in hardship or crisis</navtitle><shortdesc>Vulnerable people facing homelessness, poverty, displacement or urgent distress.</shortdesc></topicmeta>
+    <topicmeta><navtitle>People in hardship or crisis</navtitle><shortdesc>Vulnerable people facing homelessness, poverty, displacement or urgent distress.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0007"/></topicmeta>
     <subjectdef keys="wf-0036" href="../audience/wf-0036.dita">
-      <topicmeta><navtitle>Vulnerable people</navtitle><shortdesc>People described generally as vulnerable or at risk, including those needing help to stay safe at home, with no single condition named.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Vulnerable people</navtitle><shortdesc>People described generally as vulnerable or at risk, including those needing help to stay safe at home, with no single condition named.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0036"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0046" href="../audience/wf-0046.dita">
-      <topicmeta><navtitle>People who are homeless</navtitle><shortdesc>People who are homeless, sleeping rough or at risk of losing their home.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People who are homeless</navtitle><shortdesc>People who are homeless, sleeping rough or at risk of losing their home.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0046"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0047" href="../audience/wf-0047.dita">
-      <topicmeta><navtitle>Refugees and asylum seekers</navtitle><shortdesc>People who have fled their country and are seeking or have been granted protection, including unaccompanied asylum-seeking children.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Refugees and asylum seekers</navtitle><shortdesc>People who have fled their country and are seeking or have been granted protection, including unaccompanied asylum-seeking children.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0047"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0071" href="../audience/wf-0071.dita">
-      <topicmeta><navtitle>People on low income or in financial hardship</navtitle><shortdesc>Individuals and families struggling with money, on a low income or means-tested benefits, or otherwise in need of material help.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People on low income or in financial hardship</navtitle><shortdesc>Individuals and families struggling with money, on a low income or means-tested benefits, or otherwise in need of material help.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0071"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0072" href="../audience/wf-0072.dita">
-      <topicmeta><navtitle>People in crisis or distress</navtitle><shortdesc>People in urgent need, crisis or extreme distress who need immediate help, including children at serious risk of harm.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People in crisis or distress</navtitle><shortdesc>People in urgent need, crisis or extreme distress who need immediate help, including children at serious risk of harm.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0072"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0008" href="../audience/wf-0008.dita">
-    <topicmeta><navtitle>Children and young people</navtitle><shortdesc>Children, teenagers and young people defined by age band, including pupils, juniors and under-age groups, along with adults defined by a minimum age.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Children and young people</navtitle><shortdesc>Children, teenagers and young people defined by age band, including pupils, juniors and under-age groups, along with adults defined by a minimum age.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0008"/></topicmeta>
     <subjectdef keys="wf-0039" href="../audience/wf-0039.dita">
-      <topicmeta><navtitle>Adults aged 18 and over</navtitle><shortdesc>Services for adults, described with the word "adults" and a minimum age of around 16 to 18.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Adults aged 18 and over</navtitle><shortdesc>Services for adults, described with the word "adults" and a minimum age of around 16 to 18.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0039"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0055" href="../audience/wf-0055.dita">
-      <topicmeta><navtitle>Children and young people</navtitle><shortdesc>Services for children and young people as one broad group, usually with an age range from birth or primary age up to the late teens or 25, plus some professionals who work with them.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Children and young people</navtitle><shortdesc>Services for children and young people as one broad group, usually with an age range from birth or primary age up to the late teens or 25, plus some professionals who work with them.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0055"/><data name="skos:narrower" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0075"/><data name="skos:narrower" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0076"/><data name="skos:narrower" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0083"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0068" href="../audience/wf-0068.dita">
-      <topicmeta><navtitle>Schools and pupils</navtitle><shortdesc>Services aimed at schools, colleges and their pupils, whether primary, secondary or whole-school.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Schools and pupils</navtitle><shortdesc>Services aimed at schools, colleges and their pupils, whether primary, secondary or whole-school.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0068"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0073" href="../audience/wf-0073.dita">
-      <topicmeta><navtitle>Teenagers</navtitle><shortdesc>Services for teenagers or teens, including some with a stated age range or a specific condition.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Teenagers</navtitle><shortdesc>Services for teenagers or teens, including some with a stated age range or a specific condition.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0073"/><data name="skos:broader" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0083"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0078" href="../audience/wf-0078.dita">
-      <topicmeta><navtitle>Juniors</navtitle><shortdesc>Junior members or players, typically children in club, sports or activity settings.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Juniors</navtitle><shortdesc>Junior members or players, typically children in club, sports or activity settings.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0078"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0079" href="../audience/wf-0079.dita">
-      <topicmeta><navtitle>Under-age groups (under 18s and similar)</navtitle><shortdesc>Services for people below an upper age limit, such as under 18s, under 16s or under 10s, sometimes needing adult supervision.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Under-age groups (under 18s and similar)</navtitle><shortdesc>Services for people below an upper age limit, such as under 18s, under 16s or under 10s, sometimes needing adult supervision.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0079"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0083" href="../audience/wf-0083.dita">
-      <topicmeta><navtitle>Young people aged around 10 to 19</navtitle><shortdesc>Services for young people with a stated age range, usually early teens to about 18 or 19.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Young people aged around 10 to 19</navtitle><shortdesc>Services for young people with a stated age range, usually early teens to about 18 or 19.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0083"/><data name="skos:broader" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0055"/><data name="skos:narrower" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0073"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0009" href="../audience/wf-0009.dita">
-    <topicmeta><navtitle>People with disabilities or additional needs</navtitle><shortdesc>Children and adults with learning, physical, sensory or neurodevelopmental disabilities and special educational needs, and their families.</shortdesc></topicmeta>
+    <topicmeta><navtitle>People with disabilities or additional needs</navtitle><shortdesc>Children and adults with learning, physical, sensory or neurodevelopmental disabilities and special educational needs, and their families.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0009"/></topicmeta>
     <subjectdef keys="wf-0019" href="../audience/wf-0019.dita">
-      <topicmeta><navtitle>Neurodivergent people and their families</navtitle><shortdesc>Neurodivergent children, young people and adults, including those with autism, ADHD and related conditions, and the parents or carers who support them.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Neurodivergent people and their families</navtitle><shortdesc>Neurodivergent children, young people and adults, including those with autism, ADHD and related conditions, and the parents or carers who support them.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0019"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0025" href="../audience/wf-0025.dita">
-      <topicmeta><navtitle>Autistic people</navtitle><shortdesc>Autistic people of any age, including those on the autistic spectrum or with Asperger Syndrome, and their families.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Autistic people</navtitle><shortdesc>Autistic people of any age, including those on the autistic spectrum or with Asperger Syndrome, and their families.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0025"/><data name="skos:related" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0045"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0035" href="../audience/wf-0035.dita">
-      <topicmeta><navtitle>Families of children with SEND up to 25</navtitle><shortdesc>Families or parents of a child or young person, up to age 25, who has special educational needs or disabilities.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Families of children with SEND up to 25</navtitle><shortdesc>Families or parents of a child or young person, up to age 25, who has special educational needs or disabilities.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0035"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0044" href="../audience/wf-0044.dita">
-      <topicmeta><navtitle>People with learning disabilities</navtitle><shortdesc>People with a learning disability or learning difficulty, of any age but mostly adults.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People with learning disabilities</navtitle><shortdesc>People with a learning disability or learning difficulty, of any age but mostly adults.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0044"/><data name="skos:related" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0045"/><data name="skos:related" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0057"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0045" href="../audience/wf-0045.dita">
-      <topicmeta><navtitle>Adults with learning disabilities and autism</navtitle><shortdesc>Adults with a learning disability and/or autism, sometimes with other conditions such as physical disability or complex needs, often for care and housing.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Adults with learning disabilities and autism</navtitle><shortdesc>Adults with a learning disability and/or autism, sometimes with other conditions such as physical disability or complex needs, often for care and housing.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0045"/><data name="skos:related" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0025"/><data name="skos:related" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0044"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0056" href="../audience/wf-0056.dita">
-      <topicmeta><navtitle>People with disabilities or health conditions</navtitle><shortdesc>People with a disability or a physical or mental health condition, often listed together with other barriers such as neurodiversity or barriers to work.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People with disabilities or health conditions</navtitle><shortdesc>People with a disability or a physical or mental health condition, often listed together with other barriers such as neurodiversity or barriers to work.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0056"/><data name="skos:narrower" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0026"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0057" href="../audience/wf-0057.dita">
-      <topicmeta><navtitle>Adults with learning and physical disabilities</navtitle><shortdesc>Adults (sometimes teenagers) who have both a learning disability and a physical disability, including those with severe needs who require accommodation and personal care.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Adults with learning and physical disabilities</navtitle><shortdesc>Adults (sometimes teenagers) who have both a learning disability and a physical disability, including those with severe needs who require accommodation and personal care.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0057"/><data name="skos:related" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0044"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0062" href="../audience/wf-0062.dita">
-      <topicmeta><navtitle>People with sight loss or sensory impairment</navtitle><shortdesc>People who are blind, partially sighted or have other vision loss, along with people with sight and/or hearing loss or sensory impairments generally.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People with sight loss or sensory impairment</navtitle><shortdesc>People who are blind, partially sighted or have other vision loss, along with people with sight and/or hearing loss or sensory impairments generally.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0062"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0070" href="../audience/wf-0070.dita">
-      <topicmeta><navtitle>Children with disabilities or additional needs</navtitle><shortdesc>Children and young people with a disability, special needs or a named condition such as Down's syndrome or cerebral palsy, and sometimes their families.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Children with disabilities or additional needs</navtitle><shortdesc>Children and young people with a disability, special needs or a named condition such as Down's syndrome or cerebral palsy, and sometimes their families.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0070"/><data name="skos:narrower" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0076"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0076" href="../audience/wf-0076.dita">
-      <topicmeta><navtitle>Children and young people with SEND</navtitle><shortdesc>Children and young people, often up to age 25, described in full as having special educational needs and disabilities, including those who receive support in school or early years.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Children and young people with SEND</navtitle><shortdesc>Children and young people, often up to age 25, described in full as having special educational needs and disabilities, including those who receive support in school or early years.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0076"/><data name="skos:broader" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0055"/><data name="skos:broader" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0070"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0010" href="../audience/wf-0010.dita">
-    <topicmeta><navtitle>Parents and carers</navtitle><shortdesc>Parents, guardians and carers of children, with some couples and partners.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Parents and carers</navtitle><shortdesc>Parents, guardians and carers of children, with some couples and partners.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0010"/></topicmeta>
     <subjectdef keys="wf-0034" href="../audience/wf-0034.dita">
-      <topicmeta><navtitle>Couples and partners</navtitle><shortdesc>Couples, partners, spouses and people looking at relationships, including friends and partners of group members.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Couples and partners</navtitle><shortdesc>Couples, partners, spouses and people looking at relationships, including friends and partners of group members.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0034"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0085" href="../audience/wf-0085.dita">
-      <topicmeta><navtitle>Parents and carers</navtitle><shortdesc>Parents, carers and other family adults (such as grandparents or childminders) who look after children, including parent carers of children with additional needs.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Parents and carers</navtitle><shortdesc>Parents, carers and other family adults (such as grandparents or childminders) who look after children, including parent carers of children with additional needs.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0085"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0087" href="../audience/wf-0087.dita">
-      <topicmeta><navtitle>Parents and guardians</navtitle><shortdesc>Parents and guardians as a group, including single parents, fathers and parents who are worried, isolated or seeking company.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Parents and guardians</navtitle><shortdesc>Parents and guardians as a group, including single parents, fathers and parents who are worried, isolated or seeking company.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0087"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0011" href="../audience/wf-0011.dita">
-    <topicmeta><navtitle>People affected by crime or abuse</navtitle><shortdesc>Offenders, victims of crime and survivors of domestic, sexual or other abuse.</shortdesc></topicmeta>
+    <topicmeta><navtitle>People affected by crime or abuse</navtitle><shortdesc>Offenders, victims of crime and survivors of domestic, sexual or other abuse.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0011"/></topicmeta>
     <subjectdef keys="wf-0017" href="../audience/wf-0017.dita">
-      <topicmeta><navtitle>People in or affected by criminal justice</navtitle><shortdesc>Offenders, ex-offenders and people in prison or on probation, together with victims of crime and their families.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People in or affected by criminal justice</navtitle><shortdesc>Offenders, ex-offenders and people in prison or on probation, together with victims of crime and their families.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0017"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0018" href="../audience/wf-0018.dita">
-      <topicmeta><navtitle>People affected by domestic or sexual abuse</navtitle><shortdesc>Survivors and victims of domestic abuse, sexual violence, stalking or childhood abuse, and those worried about someone else being abused.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People affected by domestic or sexual abuse</navtitle><shortdesc>Survivors and victims of domestic abuse, sexual violence, stalking or childhood abuse, and those worried about someone else being abused.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0018"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0012" href="../audience/wf-0012.dita">
-    <topicmeta><navtitle>Older people and carers</navtitle><shortdesc>Older people, including those with dementia, and the unpaid carers and families who support them.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Older people and carers</navtitle><shortdesc>Older people, including those with dementia, and the unpaid carers and families who support them.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0012"/></topicmeta>
     <subjectdef keys="wf-0021" href="../audience/wf-0021.dita">
-      <topicmeta><navtitle>Older people</navtitle><shortdesc>People described by age as older, typically over 55, 60, 65 or 75, including those with age-related frailty or conditions.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Older people</navtitle><shortdesc>People described by age as older, typically over 55, 60, 65 or 75, including those with age-related frailty or conditions.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0021"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0024" href="../audience/wf-0024.dita">
-      <topicmeta><navtitle>People living with dementia</navtitle><shortdesc>People who have dementia or are affected by it, including those with advanced dementia.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People living with dementia</navtitle><shortdesc>People who have dementia or are affected by it, including those with advanced dementia.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0024"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0041" href="../audience/wf-0041.dita">
-      <topicmeta><navtitle>Carers</navtitle><shortdesc>Unpaid or informal carers described simply as carers, including foster carers, former carers and partners who care.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Carers</navtitle><shortdesc>Unpaid or informal carers described simply as carers, including foster carers, former carers and partners who care.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0041"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0013" href="../audience/wf-0013.dita">
-    <topicmeta><navtitle>Young children and their families</navtitle><shortdesc>Babies, toddlers and pre-school children, and families with children.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Young children and their families</navtitle><shortdesc>Babies, toddlers and pre-school children, and families with children.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0013"/></topicmeta>
     <subjectdef keys="wf-0075" href="../audience/wf-0075.dita">
-      <topicmeta><navtitle>Babies, toddlers and pre-school children</navtitle><shortdesc>Babies and toddlers, typically from birth to around five years, as the people the activity is for.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Babies, toddlers and pre-school children</navtitle><shortdesc>Babies and toddlers, typically from birth to around five years, as the people the activity is for.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0075"/><data name="skos:broader" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0055"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0084" href="../audience/wf-0084.dita">
-      <topicmeta><navtitle>Families with children</navtitle><shortdesc>Families with children or young people up to the late teens, including young families, as a whole household audience.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Families with children</navtitle><shortdesc>Families with children or young people up to the late teens, including young families, as a whole household audience.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0084"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0014" href="../audience/wf-0014.dita">
-    <topicmeta><navtitle>People wanting to get active</navtitle><shortdesc>People of any fitness level, including those nervous about exercise, who want gentle or inclusive physical activity.</shortdesc></topicmeta>
+    <topicmeta><navtitle>People wanting to get active</navtitle><shortdesc>People of any fitness level, including those nervous about exercise, who want gentle or inclusive physical activity.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0014"/></topicmeta>
     <subjectdef keys="wf-0089" href="../audience/wf-0089.dita">
-      <topicmeta><navtitle>People returning to exercise gently</navtitle><shortdesc>People who are out of practice, low in fitness or nervous about exercise and want an easy or low impact way back into activity.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People returning to exercise gently</navtitle><shortdesc>People who are out of practice, low in fitness or nervous about exercise and want an easy or low impact way back into activity.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0089"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0090" href="../audience/wf-0090.dita">
-      <topicmeta><navtitle>All ages and fitness levels</navtitle><shortdesc>Activities stated as suitable for people of any fitness level, age or ability, including beginners.</shortdesc></topicmeta>
+      <topicmeta><navtitle>All ages and fitness levels</navtitle><shortdesc>Activities stated as suitable for people of any fitness level, age or ability, including beginners.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0090"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="wf-0015" href="../audience/wf-0015.dita">
-    <topicmeta><navtitle>People in or seeking work</navtitle><shortdesc>Unemployed people and jobseekers, along with professionals who deliver or refer to services.</shortdesc></topicmeta>
+    <topicmeta><navtitle>People in or seeking work</navtitle><shortdesc>Unemployed people and jobseekers, along with professionals who deliver or refer to services.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0015"/></topicmeta>
     <subjectdef keys="wf-0080" href="../audience/wf-0080.dita">
-      <topicmeta><navtitle>Professionals and practitioners</navtitle><shortdesc>Workers and practitioners who use or deliver a service in a professional capacity, such as referrers, support workers, facilitators and other professionals.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Professionals and practitioners</navtitle><shortdesc>Workers and practitioners who use or deliver a service in a professional capacity, such as referrers, support workers, facilitators and other professionals.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0080"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0086" href="../audience/wf-0086.dita">
-      <topicmeta><navtitle>People out of work or seeking work</navtitle><shortdesc>Unemployed and economically inactive people, jobseekers and people who have lost their job or face barriers to getting into work.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People out of work or seeking work</navtitle><shortdesc>Unemployed and economically inactive people, jobseekers and people who have lost their job or face barriers to getting into work.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0086"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="aud-g-other" href="../audience/aud-g-other.dita">
-    <topicmeta><navtitle>Categories not yet in a group</navtitle><shortdesc>Categories that sit alone in the clustering hierarchy.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Categories not yet in a group</navtitle><shortdesc>Categories that sit alone in the clustering hierarchy.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#aud-g-other"/></topicmeta>
     <subjectdef keys="wf-0016" href="../audience/wf-0016.dita">
-      <topicmeta><navtitle>Armed forces community</navtitle><shortdesc>Serving personnel, reservists, cadets, veterans and their families or dependants.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Armed forces community</navtitle><shortdesc>Serving personnel, reservists, cadets, veterans and their families or dependants.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0016"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0020" href="../audience/wf-0020.dita">
-      <topicmeta><navtitle>Women</navtitle><shortdesc>Women and ladies of any age or background, including women's groups and women with higher levels of need.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Women</navtitle><shortdesc>Women and ladies of any age or background, including women's groups and women with higher levels of need.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0020"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0030" href="../audience/wf-0030.dita">
-      <topicmeta><navtitle>People going through menopause</navtitle><shortdesc>People experiencing menopause or perimenopause and their partners, along with related women's health issues such as pelvic floor weakness.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People going through menopause</navtitle><shortdesc>People experiencing menopause or perimenopause and their partners, along with related women's health issues such as pelvic floor weakness.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0030"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0037" href="../audience/wf-0037.dita">
-      <topicmeta><navtitle>Registered with a local GP or NHS staff</navtitle><shortdesc>People eligible through being registered with a GP in a named area or scheme, together with NHS staff and a few NHS-related groups.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Registered with a local GP or NHS staff</navtitle><shortdesc>People eligible through being registered with a GP in a named area or scheme, together with NHS staff and a few NHS-related groups.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0037"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0038" href="../audience/wf-0038.dita">
-      <topicmeta><navtitle>People affected by OCD</navtitle><shortdesc>People with obsessive-compulsive disorder or closely related conditions (such as body-focused repetitive behaviours), along with their partners, parents and loved ones.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People affected by OCD</navtitle><shortdesc>People with obsessive-compulsive disorder or closely related conditions (such as body-focused repetitive behaviours), along with their partners, parents and loved ones.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0038"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0042" href="../audience/wf-0042.dita">
-      <topicmeta><navtitle>Players and participants of all levels</navtitle><shortdesc>People who take part in a sport or game and welcome players of any age, skill or experience level, from beginners to experienced.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Players and participants of all levels</navtitle><shortdesc>People who take part in a sport or game and welcome players of any age, skill or experience level, from beginners to experienced.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0042"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0043" href="../audience/wf-0043.dita">
-      <topicmeta><navtitle>LGBTQ+ and trans people</navtitle><shortdesc>Lesbian, gay, bisexual, trans, non-binary and queer people, including young people and their friends, partners or family.</shortdesc></topicmeta>
+      <topicmeta><navtitle>LGBTQ+ and trans people</navtitle><shortdesc>Lesbian, gay, bisexual, trans, non-binary and queer people, including young people and their friends, partners or family.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0043"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0049" href="../audience/wf-0049.dita">
-      <topicmeta><navtitle>Gardeners and nature lovers</navtitle><shortdesc>People interested in gardening, plants, allotments and green activities.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Gardeners and nature lovers</navtitle><shortdesc>People interested in gardening, plants, allotments and green activities.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0049"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0050" href="../audience/wf-0050.dita">
-      <topicmeta><navtitle>People with limited mobility</navtitle><shortdesc>People who find it hard to move around, because of disability, illness, age or risk of falls, including wheelchair users.</shortdesc></topicmeta>
+      <topicmeta><navtitle>People with limited mobility</navtitle><shortdesc>People who find it hard to move around, because of disability, illness, age or risk of falls, including wheelchair users.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0050"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0058" href="../audience/wf-0058.dita">
-      <topicmeta><navtitle>Breastfeeding mothers</navtitle><shortdesc>Mothers and families who are breastfeeding or wish to breastfeed, including those combination feeding or expressing.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Breastfeeding mothers</navtitle><shortdesc>Mothers and families who are breastfeeding or wish to breastfeed, including those combination feeding or expressing.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0058"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0063" href="../audience/wf-0063.dita">
-      <topicmeta><navtitle>Deaf and hard of hearing people</navtitle><shortdesc>Deaf people and people with hearing loss, tinnitus or NHS hearing aids, including those needing hearing aid care.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Deaf and hard of hearing people</navtitle><shortdesc>Deaf people and people with hearing loss, tinnitus or NHS hearing aids, including those needing hearing aid care.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0063"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0081" href="../audience/wf-0081.dita">
-      <topicmeta><navtitle>Craft enthusiasts and stitchers</navtitle><shortdesc>People who enjoy crafts such as embroidery, knitting and lace, from complete beginners to experienced makers.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Craft enthusiasts and stitchers</navtitle><shortdesc>People who enjoy crafts such as embroidery, knitting and lace, from complete beginners to experienced makers.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0081"/></topicmeta>
     </subjectdef>
     <subjectdef keys="wf-0082" href="../audience/wf-0082.dita">
-      <topicmeta><navtitle>Businesses and business owners</navtitle><shortdesc>Businesses of any size or stage, including start-ups, self-employed people and business owners, as the audience for support.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Businesses and business owners</navtitle><shortdesc>Businesses of any size or stage, including start-ups, self-employed people and business owners, as the audience for support.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0082"/></topicmeta>
     </subjectdef>
   </subjectdef>
 </subjectScheme>

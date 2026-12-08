@@ -5,102 +5,102 @@
 <subjectScheme id="eligibility" xml:lang="en-GB">
   <title>ORUK eligibility (draft from the pilot)</title>
   <subjectdef keys="el-0001" href="../eligibility/el-0001.dita">
-    <topicmeta><navtitle>Lives in a certain area</navtitle><shortdesc>Services restricted to people who live in, or are registered or resident in, a named county, council area, parish or country.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Lives in a certain area</navtitle><shortdesc>Services restricted to people who live in, or are registered or resident in, a named county, council area, parish or country.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0001"/></topicmeta>
     <subjectdef keys="el-0005" href="../eligibility/el-0005.dita">
-      <topicmeta><navtitle>Registered with a local GP or NHS</navtitle><shortdesc>Services open only to people registered with a GP surgery in a named area, or otherwise tied to the NHS as staff or hospital patients.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Registered with a local GP or NHS</navtitle><shortdesc>Services open only to people registered with a GP surgery in a named area, or otherwise tied to the NHS as staff or hospital patients.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0005"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0007" href="../eligibility/el-0007.dita">
-      <topicmeta><navtitle>Lives in Dorset</navtitle><shortdesc>Services restricted to people who live in Dorset or in a part of it, sometimes with neighbouring counties or postcode areas.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Lives in Dorset</navtitle><shortdesc>Services restricted to people who live in Dorset or in a part of it, sometimes with neighbouring counties or postcode areas.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0007"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0013" href="../eligibility/el-0013.dita">
-      <topicmeta><navtitle>Lives in Shropshire and nearby areas</navtitle><shortdesc>Services restricted to people living in Shropshire, Telford and Wrekin or other named nearby places and regions, including some military-base dependants.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Lives in Shropshire and nearby areas</navtitle><shortdesc>Services restricted to people living in Shropshire, Telford and Wrekin or other named nearby places and regions, including some military-base dependants.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0013"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0015" href="../eligibility/el-0015.dita">
-      <topicmeta><navtitle>Lives in the UK or England</navtitle><shortdesc>Services open to people living anywhere in a whole country such as the UK, England or England and Wales, rather than a local area.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Lives in the UK or England</navtitle><shortdesc>Services open to people living anywhere in a whole country such as the UK, England or England and Wales, rather than a local area.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0015"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0016" href="../eligibility/el-0016.dita">
-      <topicmeta><navtitle>Lives in North Lincolnshire</navtitle><shortdesc>Services restricted to people who live or run a business in North Lincolnshire, sometimes together with North East Lincolnshire.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Lives in North Lincolnshire</navtitle><shortdesc>Services restricted to people who live or run a business in North Lincolnshire, sometimes together with North East Lincolnshire.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0016"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0023" href="../eligibility/el-0023.dita">
-      <topicmeta><navtitle>Local residents of a village or parish</navtitle><shortdesc>Services for people who simply count as residents, or who live in a named parish, village, estate or type of housing.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Local residents of a village or parish</navtitle><shortdesc>Services for people who simply count as residents, or who live in a named parish, village, estate or type of housing.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0023"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0032" href="../eligibility/el-0032.dita">
-      <topicmeta><navtitle>Lives in Bournemouth, Christchurch or Poole</navtitle><shortdesc>Services restricted to people living in the Bournemouth, Christchurch and Poole council area, including families and visitors to Bournemouth.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Lives in Bournemouth, Christchurch or Poole</navtitle><shortdesc>Services restricted to people living in the Bournemouth, Christchurch and Poole council area, including families and visitors to Bournemouth.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0032"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="el-0002" href="../eligibility/el-0002.dita">
-    <topicmeta><navtitle>Age or school stage</navtitle><shortdesc>Services for people defined by a minimum age, a young age or stage, or attendance at a particular school.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Age or school stage</navtitle><shortdesc>Services for people defined by a minimum age, a young age or stage, or attendance at a particular school.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0002"/></topicmeta>
     <subjectdef keys="el-0008" href="../eligibility/el-0008.dita">
-      <topicmeta><navtitle>Aged 50, 55 or 65 and over</navtitle><shortdesc>Services for older people, set by a minimum age of around 50 to 65.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Aged 50, 55 or 65 and over</navtitle><shortdesc>Services for older people, set by a minimum age of around 50 to 65.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0008"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0012" href="../eligibility/el-0012.dita">
-      <topicmeta><navtitle>Aged 16 or over</navtitle><shortdesc>Services open to people at or above a minimum age of 16.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Aged 16 or over</navtitle><shortdesc>Services open to people at or above a minimum age of 16.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0012"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0014" href="../eligibility/el-0014.dita">
-      <topicmeta><navtitle>Aged 18 or over</navtitle><shortdesc>Services open to adults, set by a minimum age of 18 (or 17), including phrases like adults only.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Aged 18 or over</navtitle><shortdesc>Services open to adults, set by a minimum age of 18 (or 17), including phrases like adults only.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0014"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0019" href="../eligibility/el-0019.dita">
-      <topicmeta><navtitle>Young children by age or school stage</navtitle><shortdesc>Services for young children defined by their age or by their nursery or school stage, such as babies, toddlers, pre-schoolers and primary pupils.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Young children by age or school stage</navtitle><shortdesc>Services for young children defined by their age or by their nursery or school stage, such as babies, toddlers, pre-schoolers and primary pupils.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0019"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0020" href="../eligibility/el-0020.dita">
-      <topicmeta><navtitle>Pupils of a particular school</navtitle><shortdesc>Services limited to children or students who attend a named school or type of school.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Pupils of a particular school</navtitle><shortdesc>Services limited to children or students who attend a named school or type of school.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0020"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="el-0003" href="../eligibility/el-0003.dita">
-    <topicmeta><navtitle>Booking, membership or contact first</navtitle><shortdesc>Services that must be accessed by joining as a member, booking, making an appointment or getting in touch before attending.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Booking, membership or contact first</navtitle><shortdesc>Services that must be accessed by joining as a member, booking, making an appointment or getting in touch before attending.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0003"/></topicmeta>
     <subjectdef keys="el-0011" href="../eligibility/el-0011.dita">
-      <topicmeta><navtitle>Single-gender or linked to members</navtitle><shortdesc>Services open only to one gender, such as women-only or men-only, or to people linked to existing members or a centre's other services.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Single-gender or linked to members</navtitle><shortdesc>Services open only to one gender, such as women-only or men-only, or to people linked to existing members or a centre's other services.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0011"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0021" href="../eligibility/el-0021.dita">
-      <topicmeta><navtitle>Term-time and time-limited access</navtitle><shortdesc>Conditions that limit when or for how long a person can use a service, such as term-time-only sessions, fixed stay lengths, or having to attend at set intervals.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Term-time and time-limited access</navtitle><shortdesc>Conditions that limit when or for how long a person can use a service, such as term-time-only sessions, fixed stay lengths, or having to attend at set intervals.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0021"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0024" href="../eligibility/el-0024.dita">
-      <topicmeta><navtitle>No referral or diagnosis needed</navtitle><shortdesc>Phrases saying what a person does not need in order to join, such as a referral, diagnosis or membership, along with related notes on prior experience or beginner level.</shortdesc></topicmeta>
+      <topicmeta><navtitle>No referral or diagnosis needed</navtitle><shortdesc>Phrases saying what a person does not need in order to join, such as a referral, diagnosis or membership, along with related notes on prior experience or beginner level.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0024"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0025" href="../eligibility/el-0025.dita">
-      <topicmeta><navtitle>By appointment only</navtitle><shortdesc>Services or sessions that can only be used by making an appointment, or where an appointment is the way in.</shortdesc></topicmeta>
+      <topicmeta><navtitle>By appointment only</navtitle><shortdesc>Services or sessions that can only be used by making an appointment, or where an appointment is the way in.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0025"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0026" href="../eligibility/el-0026.dita">
-      <topicmeta><navtitle>Membership required</navtitle><shortdesc>Services open only to members, or where joining a club, group or library is needed in order to use them.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Membership required</navtitle><shortdesc>Services open only to members, or where joining a club, group or library is needed in order to use them.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0026"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0027" href="../eligibility/el-0027.dita">
-      <topicmeta><navtitle>Contact first before attending</navtitle><shortdesc>People must get in touch with the service, by phone, email or form, before they come, for example to check eligibility, discuss needs or confirm a date.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Contact first before attending</navtitle><shortdesc>People must get in touch with the service, by phone, email or form, before they come, for example to check eligibility, discuss needs or confirm a date.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0027"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0028" href="../eligibility/el-0028.dita">
-      <topicmeta><navtitle>Booking required</navtitle><shortdesc>A place or session must be booked before attending, by phone, email or an online system.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Booking required</navtitle><shortdesc>A place or session must be booked before attending, by phone, email or an online system.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0028"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0033" href="../eligibility/el-0033.dita">
-      <topicmeta><navtitle>Living alone, housebound or unable to access services</navtitle><shortdesc>Conditions about a person's home life or ability to get out, such as living alone, being housebound, being unable to travel or use universal services.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Living alone, housebound or unable to access services</navtitle><shortdesc>Conditions about a person's home life or ability to get out, such as living alone, being housebound, being unable to travel or use universal services.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0033"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="el-0004" href="../eligibility/el-0004.dita">
-    <topicmeta><navtitle>Referral required</navtitle><shortdesc>Services that can only be used after a referral from the council, a health professional, another professional or an organisation.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Referral required</navtitle><shortdesc>Services that can only be used after a referral from the council, a health professional, another professional or an organisation.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0004"/></topicmeta>
     <subjectdef keys="el-0006" href="../eligibility/el-0006.dita">
-      <topicmeta><navtitle>Referral through the local council</navtitle><shortdesc>Access arranged through referral from, or funding by, the local council or local authority, sometimes together with the NHS.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Referral through the local council</navtitle><shortdesc>Access arranged through referral from, or funding by, the local council or local authority, sometimes together with the NHS.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0006"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0017" href="../eligibility/el-0017.dita">
-      <topicmeta><navtitle>Referral from a health professional</navtitle><shortdesc>Services that need a referral from a GP, doctor, nurse or other healthcare professional.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Referral from a health professional</navtitle><shortdesc>Services that need a referral from a GP, doctor, nurse or other healthcare professional.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0017"/><data name="skos:broader" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0018"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0018" href="../eligibility/el-0018.dita">
-      <topicmeta><navtitle>Referral by a professional</navtitle><shortdesc>Referral by a professional of any kind, such as a social worker or staff member, sometimes with self-referral also accepted.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Referral by a professional</navtitle><shortdesc>Referral by a professional of any kind, such as a social worker or staff member, sometimes with self-referral also accepted.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0018"/><data name="skos:broader" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0022"/><data name="skos:narrower" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0017"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0022" href="../eligibility/el-0022.dita">
-      <topicmeta><navtitle>Referral required</navtitle><shortdesc>General statements that a referral is needed, or that referrals come from agencies, charities or other organisations, without naming a single kind of referrer.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Referral required</navtitle><shortdesc>General statements that a referral is needed, or that referrals come from agencies, charities or other organisations, without naming a single kind of referrer.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0022"/><data name="skos:narrower" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0018"/></topicmeta>
     </subjectdef>
   </subjectdef>
   <subjectdef keys="elig-g-other" href="../eligibility/elig-g-other.dita">
-    <topicmeta><navtitle>Categories not yet in a group</navtitle><shortdesc>Categories that sit alone in the clustering hierarchy.</shortdesc></topicmeta>
+    <topicmeta><navtitle>Categories not yet in a group</navtitle><shortdesc>Categories that sit alone in the clustering hierarchy.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#elig-g-other"/></topicmeta>
     <subjectdef keys="el-0009" href="../eligibility/el-0009.dita">
-      <topicmeta><navtitle>Low income or on benefits</navtitle><shortdesc>Services open to people on a low income, in receipt of benefits, or in financial hardship.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Low income or on benefits</navtitle><shortdesc>Services open to people on a low income, in receipt of benefits, or in financial hardship.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0009"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0010" href="../eligibility/el-0010.dita">
-      <topicmeta><navtitle>Covers a named street or estate</navtitle><shortdesc>The service covers a small local area defined by a named road, lane, close, way or housing estate within a Shropshire town or village.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Covers a named street or estate</navtitle><shortdesc>The service covers a small local area defined by a named road, lane, close, way or housing estate within a Shropshire town or village.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0010"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0030" href="../eligibility/el-0030.dita">
-      <topicmeta><navtitle>Experience of abuse, trauma or crisis</navtitle><shortdesc>Conditions about a person's difficult life experiences or risks, such as abuse, bereavement, stalking or crisis, including who is not suitable because of them.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Experience of abuse, trauma or crisis</navtitle><shortdesc>Conditions about a person's difficult life experiences or risks, such as abuse, bereavement, stalking or crisis, including who is not suitable because of them.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0030"/></topicmeta>
     </subjectdef>
     <subjectdef keys="el-0031" href="../eligibility/el-0031.dita">
-      <topicmeta><navtitle>Unpaid carers</navtitle><shortdesc>Services for people who care for a relative or friend who is ill, disabled or has additional needs, or who are significantly affected by their caring role.</shortdesc></topicmeta>
+      <topicmeta><navtitle>Unpaid carers</navtitle><shortdesc>Services for people who care for a relative or friend who is ill, disabled or has additional needs, or who are significantly affected by their caring role.</shortdesc><data name="dct:identifier" value="https://istanduk.github.io/oruk-documentation/classification/vocab/eligibility.ttl#el-0031"/></topicmeta>
     </subjectdef>
   </subjectdef>
 </subjectScheme>
