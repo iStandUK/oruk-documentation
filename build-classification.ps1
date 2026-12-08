@@ -35,7 +35,11 @@ $dargs = @(
 )
 if ($SiteUrl) {
   # SKOS identifiers and the page metadata are addresses, so they need the site's address
-  $dargs += @("-Dgovuk.skos=yes", "-Dgovuk.metadata=full", "-Dgovuk.site.url=$SiteUrl")
+  $dargs += @("-Dgovuk.skos=yes", "-Dgovuk.metadata=full", "-Dgovuk.site.url=$SiteUrl",
+              # plugin 1.5: the decided "is a kind of" links as skos:broader and skos:narrower (1.4 ignores both)
+              "-Dgovuk.metadata.tables=$root\classification\skos-tables.xml",
+              # plugin 1.5: a category's "how people might ask" phrases are search phrases, not names
+              "-Dgovuk.skos.keywords=hidden")
 } else {
   Write-Host "No -SiteUrl: building without SKOS, page metadata or the 'available at' address."
 }

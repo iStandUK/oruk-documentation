@@ -49,26 +49,42 @@
         </strow>
         <strow>
           <stentry>The key, such as <codeph>st-0042</codeph></stentry>
-          <stentry><codeph>skos:notation</codeph>, and the fragment of the concept's address</stentry>
+          <stentry><codeph>skos:notation</codeph>, and the fragment of the concept's address. Each group and
+            category states its address, such as
+            <codeph>https://istanduk.github.io/oruk-documentation/classification/vocab/audience.ttl#wf-0075</codeph>,
+            so the address does not change when the publishing plugin does</stentry>
+        </strow>
+        <strow>
+          <stentry>“It is a kind of”, a link a person decided between two categories</stentry>
+          <stentry><codeph>skos:broader</codeph> from the narrower category, and <codeph>skos:narrower</codeph>
+            from the broader one. A category can then have two broader concepts: its group and the category it is
+            a kind of</stentry>
+        </strow>
+        <strow>
+          <stentry>“It overlaps with”, a link a person decided between two categories</stentry>
+          <stentry><codeph>skos:related</codeph>, from both categories</stentry>
+        </strow>
+        <strow>
+          <stentry>How people might ask for it</stentry>
+          <stentry><codeph>skos:hiddenLabel</codeph>: words a search should match, not other names for the
+            category</stentry>
         </strow>
       </simpletable>
+      <p>The last three rows need version 1.5 of the publishing plugin, which has not been released yet. A copy
+        built with version 1.4 has the hierarchy, names, definitions and notations, and not those three.</p>
     </section>
     <section>
       <title>What is not in the SKOS yet</title>
-      <p>The concept pages carry more than the SKOS files do. The publishing plugin reads names, definitions,
-        notations and the hierarchy from the subject scheme. It does not yet read these from concept pages, so
-        they appear on the pages but not in the files:</p>
+      <p>Some of what the concept pages say is left out of the files on purpose:</p>
       <ul>
-        <li>the everyday search phrases, which would be alternative labels (<codeph>skos:altLabel</codeph>)</li>
-        <li>the boundaries between categories, which would be <codeph>skos:related</codeph> links</li>
-        <li>the links a person has decided: “is a kind of” between categories, which would be further
-          <codeph>skos:broader</codeph> links, and “overlaps”, which would be <codeph>skos:related</codeph>
-          links. The files hold only the browsing hierarchy of groups and categories</li>
+        <li>the categories each page lists as “easily confused with” it. The language model's draft named
+          these pairs, and no person has checked them, so they are not <codeph>skos:related</codeph> links</li>
+        <li>the evidence, the review flags and the decisions, which describe the draft rather than the
+          categories</li>
         <li>matches to other lists, such as the Local Government Association's standard lists
           (<codeph>skos:exactMatch</codeph> and <codeph>skos:closeMatch</codeph>). No such mapping has
           been made for this draft.</li>
       </ul>
-      <p>The plugin's design records reading concept topics as SKOS concepts as planned work, not built.</p>
     </section>
     <section>
       <title>Building it</title>
@@ -77,7 +93,10 @@
       <codeblock>dita --input=service-classification.ditamap --format=govuk --output=out/classification \
   -Dgovuk.branding=istanduk -Dgovuk.print=yes \
   -Dgovuk.skos=yes -Dgovuk.metadata=full \
-  -Dgovuk.site.url=https://istanduk.github.io/oruk-documentation/classification/</codeblock>
+  -Dgovuk.site.url=https://istanduk.github.io/oruk-documentation/classification/   -Dgovuk.metadata.tables=classification/skos-tables.xml -Dgovuk.skos.keywords=hidden</codeblock>
+      <p><codeph>classification/skos-tables.xml</codeph> is a mapping table of this publication's own. It lets
+        the plugin write the “is a kind of” links as <codeph>skos:broader</codeph> and
+        <codeph>skos:narrower</codeph>.</p>
       <p>The address is where this website is published. The build script
         <codeph>build-classification.ps1</codeph> does this and takes the address as a parameter, so a copy
         published elsewhere can use its own.</p>
