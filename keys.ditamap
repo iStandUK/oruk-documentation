@@ -11,4 +11,5 @@
   <keydef keys="gloss-clustering" href="glossary/gloss-clustering.dita" format="dita" scope="local" processing-role="resource-only"/>
   <keydef keys="gloss-vector-database" href="glossary/gloss-vector-database.dita" format="dita" scope="local" processing-role="resource-only"/>
   <keydef keys="gloss-lens" href="glossary/gloss-lens.dita" format="dita" scope="local" processing-role="resource-only"/>
+  <keydef keys="gloss-register" href="glossary/gloss-register.dita" format="dita" scope="local" processing-role="resource-only"/>
 </map>

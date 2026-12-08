@@ -11,9 +11,10 @@
     <critdates>
       <created date="2026-11-19"/>
       <revised modified="2026-11-28"/>
+      <revised modified="2026-12-08"/>
     </critdates>
     <bookid>
-      <edition>Draft, 28 November 2026</edition>
+      <edition>Draft, 8 December 2026</edition>
     </bookid>
     <bookrights>
       <copyrfirst><year>2026</year></copyrfirst>
@@ -58,6 +59,7 @@
     <topicref href="topics/step-draft.dita"/>
     <topicref href="topics/named-twice.dita"/>
     <topicref href="topics/step-decide.dita"/>
+    <topicref href="topics/register.dita"/>
     <topicref href="topics/frozen-versions.dita"/>
     <topicref href="topics/existing-lists.dita"/>
   </chapter>
@@ -68,6 +70,7 @@
   <chapter href="topics/searching.dita">
     <topicref href="topics/search-safeguards.dita"/>
     <topicref href="topics/search-narrowing.dita"/>
+    <topicref href="topics/simple-and-semantic.dita"/>
     <topicref href="topics/search-users.dita"/>
   </chapter>
   <chapter href="topics/why-trust.dita"/>

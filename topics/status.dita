@@ -2,14 +2,14 @@
 <!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
 <reference id="status" xml:lang="en-GB">
   <title>Where things stand</title>
-  <shortdesc>The position of each part of the work at the end of November 2026: a draft classification and a trial search exist, and neither has been reviewed by people.</shortdesc>
+  <shortdesc>The position of each part of the work on 8 December 2026: a draft classification and a trial search exist; the project owner has made recorded decisions on some categories, but the classification as a whole has not been reviewed, and the search has not been reviewed or tried by users.</shortdesc>
   <refbody>
     <section>
       <p>This is a proof of concept. It runs on one computer, and nothing is hosted for outside
         users.</p>
     </section>
     <table frame="all" rowsep="1" colsep="1">
-      <title>State of each part, 28 November 2026</title>
+      <title>State of each part, 8 December 2026</title>
       <tgroup cols="2">
         <colspec colname="c1" colwidth="2*"/><colspec colname="c2" colwidth="3*"/>
         <thead>
@@ -20,9 +20,9 @@
           <row><entry>Gathering and cleaning the listings</entry><entry>A pilot collection of about 12,650 listings from six directories has been gathered; the routine nightly gathering is still being built</entry></row>
           <row><entry>The AI reader</entry><entry>Has restated every listing in the pilot, in about a day on one computer</entry></row>
           <row><entry>Mapping and grouping tools</entry><entry>Run on the pilot; they produced the proposed groups</entry></row>
-          <row><entry>The classification</entry><entry>A draft is published for review. Its names and definitions were written by a language model and no person has reviewed them. Version 1.0 waits on that review</entry></row>
-          <row><entry>Labelling every listing</entry><entry>Done once for the pilot against the draft; not yet running every night</entry></row>
-          <row><entry>Search</entry><entry>A trial runs on the project's computer over the pilot listings. It is not tuned, and it is not the service for AI assistants that the design describes</entry></row>
+          <row><entry>The classification</entry><entry>A draft is published for review. Its categories are kept in a register, each with an identifier that does not change. Between 26 and 29 November the project owner recorded 27 decisions in it: merges, three withdrawals, one renaming, and links saying that one category is a kind of another or that two overlap. Every category is still marked as a draft, and most names and definitions are still those a language model wrote. No version has been released</entry></row>
+          <row><entry>Labelling every listing</entry><entry>Done for the pilot against the register, most recently on 4 December; not yet running every night</entry></row>
+          <row><entry>Search</entry><entry>A trial runs on the project's computer over the pilot listings. It shows a simple search of the listings' own words beside a search by meaning. It is marked as an early trial, it is not tuned, and it is not the service for AI assistants that the design describes. No person has reviewed its results, and it has not been tried by users</entry></row>
           <row><entry>Testing against real needs</entry><entry>Run on the pilot, with a language model judging the results; no person has checked those judgements</entry></row>
           <row><entry>Hosting for professionals and the public</entry><entry>Deliberately deferred until the proof of concept has been assessed</entry></row>
         </tbody>
@@ -40,8 +40,8 @@
     <section>
       <title>What has to happen next</title>
       <ul>
-        <li>People review the proposed categories, names and definitions, and decide the pairs
-          that may be one thing named twice.</li>
+        <li>People review the remaining categories, names and definitions, and decide the 8 pairs
+          that may be one thing named twice and have no decision yet.</li>
         <li>More of the phrases in listings are placed in a category.</li>
         <li>The search is measured against questions with known good answers.</li>
       </ul>

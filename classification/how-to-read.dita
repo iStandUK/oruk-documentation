@@ -34,15 +34,30 @@
           <dd>The group the category belongs to and the dimension it is part of.</dd>
         </dlentry>
         <dlentry>
+          <dt>Related categories</dt>
+          <dd>Where a person has decided it: the categories this one is a kind of, the narrower kinds of it,
+            and the categories it overlaps with without being the same. A search for a category also finds
+            its narrower kinds.</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Brought together here</dt>
+          <dd>Categories a person merged into this one, because they said the same thing.</dd>
+        </dlentry>
+        <dlentry>
           <dt>Needs that point here</dt>
           <dd>For service-type categories, the needs in the draft catalogue that name the category. The
             need pages link back.</dd>
         </dlentry>
         <dlentry>
+          <dt>Decisions made</dt>
+          <dd>Every decision a person has recorded about the category, with the date and the reason. A page
+            without this part has not been reviewed.</dd>
+        </dlentry>
+        <dlentry>
           <dt>Evidence and status</dt>
           <dd>How many records came from each directory, how steady the group was when the data was
             resampled, whether it is a single kind of thing, and any reason a person should look at it
-            first.</dd>
+            first. These come from the clustering the category was first named from.</dd>
         </dlentry>
       </dl>
     </section>
@@ -57,15 +72,19 @@
           need.</li>
         <li><b>Records by directory</b> shows whether a category is one directory's habit. A category that
           one directory holds almost entirely is flagged.</li>
-        <li><b>Identifiers</b> such as <codeph>svc-044</codeph> are cluster numbers of this run. A new run
-          renumbers them, so they are for cross-referring within this document and not for use as stable
-          identifiers.</li>
+        <li><b>Identifiers</b> such as <codeph>st-0042</codeph> (service type), <codeph>wf-0042</codeph>
+          (audience) and <codeph>el-0042</codeph> (eligibility) come from the register of categories. An
+          identifier stays the same when a category is renamed, redefined or moved, or when the data is
+          clustered again, and it is never reused: a merged or withdrawn category keeps its identifier and
+          says what replaced it. No version has been released yet, so the identifiers are not yet for use
+          outside the project.</li>
       </ul>
     </section>
     <section>
       <title>Where to go next</title>
       <ul>
         <li><xref keyref="read-this-first"/></li>
+        <li><xref keyref="decisions"/></li>
         <li><xref keyref="review-queue"/></li>
         <li><xref keyref="machine-readable"/></li>
       </ul>

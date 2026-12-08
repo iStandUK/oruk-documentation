@@ -2,16 +2,26 @@
 <!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
 <concept id="search-narrowing" xml:lang="en-GB">
   <title>Narrowing a search</title>
-  <shortdesc>After a search, a person can narrow the results by what happens, what it is about, what it helps with and who it is for; three rules keep those choices honest.</shortdesc>
+  <shortdesc>After a search by meaning, a person can narrow the results by what happens, what it is about, what it helps with and who it is for; four rules keep those choices honest.</shortdesc>
   <conbody>
-    <p>The trial search offers choices beneath the results. Each choice is a category from the
-      draft classification, with the number of results it would leave.</p>
+    <p>The trial search offers choices beneath the results of a search by meaning. Each choice is
+      a category from the draft classification, with the number of results it would leave.</p>
     <dl>
       <dlentry>
-        <dt>A choice is a category, never a raw phrase</dt>
+        <dt>A choice is a category, not a raw phrase</dt>
         <dd>Listings say the same thing in many ways. If the phrases themselves were offered,
-          one audience would appear several times under different wordings. A phrase that fits no
-          category is not offered at all.</dd>
+          one audience would appear several times under different wordings. Two categories that
+          the project owner has merged are offered as one choice. The trial keeps to this rule for
+          what happens, what it is about and what it helps with. For who it is for, a wording that
+          no category took can still be offered in its own words; the design says such a wording
+          should not be offered, but counted and sent for review.</dd>
+      </dlentry>
+      <dlentry>
+        <dt>A wider choice also finds the narrower ones</dt>
+        <dd>The trial uses the register's “is a kind of” links. Choosing “Children and young
+          people” also finds a service that says it is for “Teenagers”. The number shown beside a
+          choice counts those narrower services too, so it matches what choosing it finds. Links
+          that say two categories overlap are not used by search.</dd>
       </dlentry>
       <dlentry>
         <dt>Only the matching part of a listing counts</dt>
@@ -26,6 +36,6 @@
           stays, marked as such.</dd>
       </dlentry>
     </dl>
-    <p>These rules come from faults seen in the trial. They are not yet tested with users.</p>
+    <p>These rules come from faults seen in the trial. They have not been tested with users.</p>
   </conbody>
 </concept>

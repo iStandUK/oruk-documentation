@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="register" xml:lang="en-GB">
+  <title>A register of categories that a person decides</title>
+  <shortdesc>The proposed categories are kept in a register. Each has an identifier that never changes, and every decision a person makes about it is recorded there with who made it, when and why.</shortdesc>
+  <conbody>
+    <p>The <term keyref="gloss-register">register</term> holds one entry for each proposed
+      category: its name, a definition, what belongs and what does not, and example wordings taken
+      from listings. Each category is given an identifier when it is first named. The identifier
+      stays with the category if it is renamed, and is never given to another.</p>
+    <p>The identifiers are not yet for use outside the project, because no version of the
+      classification has been released.</p>
+    <section>
+      <title>What a person can decide</title>
+      <ul>
+        <li><b>Merge</b> two categories that are one thing named twice.</li>
+        <li><b>Withdraw</b> a category that should not be a category at all.</li>
+        <li><b>Rename</b> a category, or move example wordings from one category to another.</li>
+        <li><b>“Is a kind of”</b>: one category sits inside another. “Teenagers” is a kind of
+          “Young people aged around 10 to 19”. “Referral from a health professional” is a kind of
+          “Referral by a professional”, which is a kind of “Referral required”.</li>
+        <li><b>“Overlaps”</b>: two categories share some people but neither contains the other,
+          such as “Autistic people” and “Adults with learning disabilities and autism”.</li>
+      </ul>
+      <p>Two categories are linked one way or the other, never both. A link that would make a
+        category a kind of itself, by going round in a circle, is refused.</p>
+    </section>
+    <section>
+      <title>The decisions made so far</title>
+      <p>Between 26 and 29 November 2026 the project owner recorded 27 decisions: 9 merges,
+        3 withdrawals, 1 renaming, 9 “is a kind of” links, 3 “overlaps” links, and the
+        move of seven wordings to the category they belong in. Most of them settle pairs that the
+        check for one thing named twice had listed.</p>
+      <p>Every category is still marked as a draft. Apart from those decisions, the names and
+        definitions are the ones the computer proposed.</p>
+    </section>
+    <section>
+      <title>A withdrawn category still counts, but is never chosen</title>
+      <p>The project owner withdrew “All ages and abilities”, “People of all ages” and
+        “People of all abilities”. They say a service is open to everyone, not who it is for.</p>
+      <p>A wording from a listing is placed in the category whose example wordings lie nearest
+        to it in meaning. When the withdrawn categories' examples were simply dropped, wordings such as “young or
+        old”, “people” and “visitors” drifted into the nearest category left, mostly “Adults
+        aged 18 and over”.</p>
+      <p>So a withdrawn category's examples still take part in that comparison. A wording that
+        they win is placed in no category at all, and the withdrawn category is never given as an
+        answer. In the latest run, 69 different wordings of who a service is for were held back in
+        this way.</p>
+    </section>
+    <section>
+      <title>One wording, one answer</title>
+      <p>A wording is now given the same place whatever its capital letters. Before this,
+        “Grandparents” was placed in “Older people” but “grandparents” was not. This makes the
+        answers consistent; it does not make them always right.</p>
+    </section>
+  </conbody>
+</concept>
