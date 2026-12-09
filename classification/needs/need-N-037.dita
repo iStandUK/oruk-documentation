@@ -10,7 +10,7 @@
     <note type="attention">Draft need (N-037). The needs catalogue is a model's draft from persona use cases and has not been agreed with stakeholders; the category links are proposals and are not confirmed.</note>
     <section><title>The need</title><p><b>Who:</b> people who smoke or vape.</p><p><b>Situation:</b> Has decided to quit, or been told to by a GP or midwife; may want one-to-one support, a group, nicotine replacement or a vape to switch to, often by phone or at a local pharmacy or library.</p><p><b>A good result:</b> Local stop smoking services, with how to start (self-referral, phone, drop-in), cost (usually free) and what support is offered.</p><p><b>How much it matters:</b> Important: a miss leaves someone without help they need.</p></section>
     <section><title>How people put it</title><ul><li>stop smoking</li><li>help to quit smoking near me</li><li>free nicotine patches</li><li>stop smoking service</li><li>I want to give up smoking</li></ul></section>
-    <section><title>Categories that should answer it</title><p>No category yet answers this need. That is a finding: the discovered categories do not cover it.</p></section>
+    <section><title>Categories that should answer it</title><ul><li><xref keyref="st-0132"/></li></ul></section>
     <section><title>Where it sits</title><p>Part of <xref keyref="needs-overview"/>.</p></section>
   </conbody>
 </concept>
